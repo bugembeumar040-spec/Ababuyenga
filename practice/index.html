@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arabic practice: reels 11-20</title>
+<meta name="claude:search" content="A phone-friendly practice page for reciting short Arabic hadith and Quran lines. Each line shows the vowelled Arabic, an English-letter reading, syllables and where to stop, with play buttons for a normal and a slowed-down audio reference and a repeat option. Cards are grouped by reel number on a deep green background.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, practical, a pocket drill card for someone filming on a phone
+   IDEA a stack of flash cards from a recitation class: Arabic large, play, repeat
+   PICTURE the Arabic line itself, big, with two round play buttons under it
+   COLOUR AND TYPE deep green field, white cards, mint accent; Amiri for Arabic, Figtree for English
+   LAYOUT one column, jump row of reel numbers, cards stack on any width */
+:root{color-scheme:light dark;--bg:light-dark(#0f3d35,#08211d);--card:light-dark(#ffffff,#12302b);--ink:light-dark(#10231f,#eef6f3);--mute:light-dark(#53665f,#a6bcb5);--acc:light-dark(#0c7a5e,#6fe0bd);--soft:light-dark(#e7f3ef,#1b413a);--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(5vw,16px) 8px;color:#fff;max-width:760px;margin:auto}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:#cfe6df;font-size:15px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px max(5vw,16px);display:flex;gap:8px;overflow-x:auto;max-width:760px;margin:auto}
+nav a{flex:none;color:#fff;text-decoration:none;border:1px solid #ffffff55;border-radius:99px;padding:8px 14px;font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center}
+main{max-width:760px;margin:auto;padding:8px max(4vw,12px) 48px}
+.reel{margin-top:22px;scroll-margin-top:70px}
+.reel h2{color:#fff;font-size:18px;margin:0 0 10px;font-weight:600}
+.reel h2 b{color:#8ff0d0;margin-right:6px}
+.card{background:var(--card);border-radius:18px;padding:18px 18px 16px;margin-bottom:12px;box-shadow:0 6px 20px #0003}
+.src{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
+.src .k{font-weight:600;color:var(--acc)}
+.ar{font-family:Amiri,serif;direction:rtl;text-align:right;font-size:clamp(26px,6.5vw,34px);line-height:1.9;margin:6px 0 10px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctl button{font:600 16px Figtree,sans-serif;border:0;border-radius:99px;min-height:48px;padding:0 18px;display:flex;align-items:center;gap:8px;cursor:pointer;background:var(--soft);color:var(--ink)}
+.ctl button.play{background:var(--acc);color:var(--on)}
+:root:not([data-theme=light]) .ctl button.play{color:light-dark(#fff,#06221c)}
+.ctl button[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:2px}
+.ctl button:focus-visible{outline:3px solid #ffb13b;outline-offset:2px}
+.ctl label{display:flex;align-items:center;gap:6px;font-size:15px;color:var(--mute);min-height:44px;padding:0 4px}
+.ctl input{width:20px;height:20px;accent-color:var(--acc)}
+svg.i{width:18px;height:18px;fill:currentColor}
+.bar{height:4px;background:var(--soft);border-radius:4px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--acc)}
+.say{margin:14px 0 4px;font-size:18px;font-weight:600}
+.syl{margin:0;color:var(--mute);font-size:15px;overflow-wrap:anywhere}
+details{margin-top:10px;font-size:15px}summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:32px}
+.note{font-size:14px;color:#cfe6df;margin:18px 4px 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><h1>Arabic practice, reels 11 to 20</h1>
+<p>Tap play, then say it with the audio. Slow is 0.7 to 0.75x speed. Turn on repeat to drill a line.</p></header>
+<nav id="nav"></nav>
+<main id="m"><p style="color:#fff">Loading lines…</p></main>
+<script>{
+const D=[{"n": "11-1", "s": 11, "t": "Allah replies to you", "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "say": "al-ḥamdu lillaahi / rabbil-ʿaalameen", "syl": "al-ḤAM-du lil-LAA-hi RAB-bil-ʿaa-la-MEEN", "stop": "This phrase is also the second verse of al-Fatihah, quoted inside the hadith. Full tajweed is not required in a hadith quote, but say it as you would in salah: stop on \"ʿaalameen\" with the final n silent of any vowel (not \"ʿaalameena\"). You may stretch the \"ee\" a little at the stop (2, 4 or 6 counts are all allowed; 2 sounds most natural here).", "q": false, "src": "Hadith"}, {"n": "11-2", "s": 11, "t": "Allah replies to you", "ar": "حَمِدَنِي عَبْدِي", "say": "ḥamidanee ʿabdee", "syl": "ḥa-MI-da-nee ʿAB-dee", "stop": "Hadith line, tajweed not required. It already ends in a long \"ee\", so keep it: \"ʿabdee\".", "q": false, "src": "Hadith"}, {"n": "12-1", "s": 12, "t": "You smell like your friends", "ar": "مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ", "say": "mathalul-jaleesiṣ-ṣaaliḥi was-saw'i // ka-ḥaamilil-miski / wa naafikhil-keer", "syl": "MA-tha-lul-ja-LEE-siṣ-ṢAA-li-ḥi was-SAW-'i // ka-ḤAA-mi-lil-MIS-ki wa-NAA-fi-khil-KEER", "stop": "Hadith line, tajweed not required. Drop the last vowel: \"keer\", not \"keeri\". If you pause at the // mark, stop as \"was-saw'\" with the hamza catch audible.", "q": false, "src": "Hadith"}, {"n": "13-1", "s": 13, "t": "Someone just cut you off", "ar": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ", "say": "laysash-shadeedu biṣ-ṣuraʿah // innamash-shadeedul-ladhee / yamliku nafsahu ʿindal-ghaḍab", "syl": "LAY-sash-sha-DEE-du biṣ-ṢU-ra-ʿah // IN-na-mash-sha-DEE-dul-la-dhee YAM-li-ku NAF-sa-hu ʿIN-dal-GHA-ḍab", "stop": "Hadith line, tajweed not required. Stop as \"ghaḍab\", not \"ghaḍabi\". The b at the stop can have a light bounce, which is natural. If you pause at the //, stop as \"biṣ-ṣuraʿah\" (the final taa becomes h), not \"ṣuraʿati\".", "q": false, "src": "Hadith"}, {"n": "14-1", "s": 14, "t": "The bankrupt millionaire", "ar": "أَتَدْرُونَ مَا الْمُفْلِسُ", "say": "atadroona mal-muflis", "syl": "a-tad-ROO-na mal-MUF-lis", "stop": "Hadith line, tajweed not required. Stop as \"muflis\", not \"muflisu\".", "q": false, "src": "Hadith"}, {"n": "15-1", "s": 15, "t": "You walk past him every day", "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ", "say": "tabassumuka fee wajhi akheeka / laka ṣadaqah", "syl": "ta-BAS-su-mu-ka fee WAJ-hi a-KHEE-ka LA-ka ṢA-da-qah", "stop": "Hadith line, tajweed not required. Stop as \"ṣadaqah\", not \"ṣadaqatun\".", "q": false, "src": "Hadith"}, {"n": "15-2", "s": 15, "t": "You walk past him every day", "ar": "لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ", "say": "laa taḥqiranna minal-maʿroofi shay'an // wa law an talqaa akhaaka / bi wajhin ṭalq", "syl": "LAA taḥ-qi-RAN-na mi-nal-maʿ-ROO-fi SHAY-'an // wa-LAW an-TAL-qaa a-KHAA-ka bi-WAJ-hin ṬALQ", "stop": "Hadith line, tajweed not required. Stop as \"ṭalq\", not \"ṭalqin\". The q at the stop gets a light bounce, which is natural. If you pause at the //, stop as \"shay'aa\" (the \"-an\" ending becomes a long aa when you stop on it).", "q": false, "src": "Hadith"}, {"n": "16-1", "s": 16, "t": "Passive income after you die", "ar": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ", "say": "idhaa maatal-insaanun-qaṭaʿa / ʿanhu ʿamaluh // illaa min thalaathah", "syl": "i-DHAA MAA-tal-in-SAA-nun-QA-ṭa-ʿa ʿAN-hu ʿA-ma-luh // IL-laa min tha-LAA-thah", "stop": "Hadith line, tajweed not required. Stop as \"thalaathah\", not \"thalaathatin\". If you pause at the //, stop as \"ʿamaluh\", not \"ʿamaluhu\".", "q": false, "src": "Hadith"}, {"n": "16-2", "s": 16, "t": "Passive income after you die", "ar": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ", "say": "man dalla ʿalaa khayrin // falahu mithlu ajri faaʿilih", "syl": "man DAL-la ʿa-LAA KHAY-rin // FA-la-hu MITH-lu AJ-ri FAA-ʿi-lih", "stop": "Hadith line, tajweed not required. Stop as \"faaʿilih\", not \"faaʿilihi\". If you pause at the //, stop as \"khayr\".", "q": false, "src": "Hadith"}, {"n": "17-1", "s": 17, "t": "No filter on that Day", "ar": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ", "say": "innallaaha laa yanẓuru / ilaa ṣuwarikum wa amwaalikum // wa laakin yanẓuru / ilaa quloobikum wa aʿmaalikum", "syl": "in-nal-LAA-ha LAA YAN-ẓu-ru i-LAA ṢU-wa-ri-kum wa-am-WAA-li-kum // wa-LAA-kin YAN-ẓu-ru i-LAA qu-LOO-bi-kum wa-aʿ-MAA-li-kum", "stop": "Hadith line, tajweed not required. \"aʿmaalikum\" already ends in m, so stop on it as written. Same if you pause at the // on \"amwaalikum\".", "q": false, "src": "Hadith"}, {"n": "18-1", "s": 18, "t": "Five stars for a stranger", "ar": "فَلَا تَقُل لَّهُمَآ أُفٍّ وَلَا تَنْهَرْهُمَا", "say": "falaa taqul-lahumaaaa uffiw / wa laa tanharhumaa", "syl": "fa-LAA ta-QUL-la-hu-MAAAA UF-fiw-wa-LAA tan-HAR-hu-maa", "stop": "Stop on \"tanharhumaa\" with the final long aa held for a normal 2 counts. Do not add any sound after it. The verse continues in the mushaf, but this is a complete phrase and stopping here is acceptable.", "q": true, "src": "Quran 17:23"}, {"n": "19-1", "s": 19, "t": "You didn't feel the Salik gate", "ar": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ", "say": "wa may-yaʿmal / mithqaala dharratin / sharray-yarah", "syl": "wa-MAY-yaʿ-mal mith-QAA-la DHAR-ra-tin SHAR-ray-YA-rah", "stop": "This is the last verse of the surah, so you always stop here. The small waw after the final h in the Arabic lengthens it to \"yarahoo\" only when you continue into another verse, which never happens here. When stopping, drop the vowel and the lengthening: say \"yarah\", with the h clearly breathed out. Not \"yarahoo\", not \"yarahu\", and not \"yaraa\" with the h dropped.", "q": true, "src": "Quran 99:8"}, {"n": "20-1", "s": 20, "t": "Why you quit the gym by February", "ar": "أَدْوَمُهَا وَإِنْ قَلَّ", "say": "adwamuhaa / wa in qall", "syl": "AD-wa-mu-haa wa-in-QALL", "stop": "Hadith line, tajweed not required. Stop as \"qall\" (hold the L a moment), not \"qalla\".", "q": false, "src": "Hadith"}, {"n": "20-2", "s": 20, "t": "Why you quit the gym by February", "ar": "كَانَ عَمَلُهُ دِيمَةً", "say": "kaana ʿamaluhu deemah", "syl": "KAA-na ʿA-ma-lu-hu DEE-mah", "stop": "Hadith line, tajweed not required. Stop as \"deemah\". The ending written as \"-tan\" becomes h when you stop, so not \"deematan\" and not \"deemataa\".", "q": false, "src": "Hadith"}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P='<svg class="i" viewBox="0 0 24 24"><path d="M7 5v14l12-7z"/></svg>',S='<svg class="i" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+const reels=[...new Set(D.map(d=>d.s))];
+document.getElementById('nav').innerHTML=reels.map(r=>`<a href="#r${r}">#${r}</a>`).join('');
+document.getElementById('m').innerHTML=reels.map(r=>{const L=D.filter(d=>d.s===r);return `<section class="reel" id="r${r}"><h2><b>#${r}</b>${esc(L[0].t)}</h2>`+L.map(d=>{
+ const f=d.q?`audio/${d.n}-%s-Alafasy.mp3`:`audio/${d.n}-%s.mp3`;
+ return `<div class="card" data-n="${esc(d.n)}" data-f="${esc(f)}"><div class="src"><span class="k">${esc(d.src)}</span><span>${d.q?'Mishary Alafasy':'Computer voice, rhythm only'}</span></div>
+ <p class="ar" lang="ar">${esc(d.ar)}</p>
+ <div class="ctl"><button class="play" data-sp="normal">${P}<span>Normal</span></button><button data-sp="slow">${P}<span>Slow</span></button><label><input type="checkbox" class="rep"> Repeat</label></div>
+ <div class="bar"><i></i></div>
+ <p class="say">${esc(d.say)}</p><p class="syl">${esc(d.syl)}</p>
+ <details><summary>How to stop</summary><p>${esc(d.stop)}</p></details></div>`}).join('')+'</section>'}).join('')+
+ '<p class="note">Hadith audio is a computer voice: use it for rhythm, and stop the way the “How to stop” note says, not the way the voice does. The Quran lines are Mishary Alafasy’s recitation (Hafs).</p>';
+const a=new Audio();a.preload='auto';let cur=null;
+function reset(){if(!cur)return;cur.c.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-pressed','false');b.querySelector('svg').outerHTML=P});cur.c.querySelector('.bar i').style.width='0'}
+document.getElementById('m').addEventListener('click',e=>{const b=e.target.closest('.ctl button');if(!b)return;const c=b.closest('.card'),sp=b.dataset.sp,src=c.dataset.f.replace('%s',sp);
+ if(cur&&cur.c===c&&cur.sp===sp&&!a.paused){a.pause();reset();cur=null;return}
+ reset();cur={c,sp,b};a.src=src;a.loop=c.querySelector('.rep').checked;
+ a.play().then(()=>{b.setAttribute('aria-pressed','true');b.querySelector('svg').outerHTML=S}).catch(()=>{b.querySelector('span').textContent='Tap again'});});
+document.getElementById('m').addEventListener('change',e=>{if(e.target.classList.contains('rep')&&cur&&cur.c===e.target.closest('.card'))a.loop=e.target.checked});
+a.addEventListener('timeupdate',()=>{if(cur&&a.duration)cur.c.querySelector('.bar i').style.width=(a.currentTime/a.duration*100)+'%'});
+a.addEventListener('ended',()=>{reset();cur=null});
+}</script></body></html>
