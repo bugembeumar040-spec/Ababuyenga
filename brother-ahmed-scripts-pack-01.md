@@ -38,7 +38,7 @@ A soft, vocals-only nasheed hum under the voice, like the bed in Ousama's Reel. 
 
 ### Hard rules
 1. **Never depict a prophet, the Prophet Muhammad ﷺ, or a Companion**, not even as a stick figure or silhouette. Every graphic below uses objects, dots or lines instead.
-2. Show Quran Arabic **only from a verified mushaf image**. Never retype it.
+2. **Arabic text.** Every "ARABIC ON SCREEN" line in this pack was copied directly from source data, never typed by hand. The Quran is the Uthmani text from the Tanzil-based alquran.cloud API. The hadith are from the public hadith-api dataset (fawazahmed0), checked against its English translations; Musnad Aḥmad 11133 came from hadithunlocked.com. For Quran on screen, a verified mushaf image is still best. If you use the text instead, copy and paste it. Never retype Arabic, because one wrong ḥarakah changes the meaning.
 3. Put ﷺ on screen at every mention. Saying it aloud is better still.
 4. Timings are estimates at 150 wpm. Re-time them to your recorded take before placing graphics.
 
@@ -67,6 +67,11 @@ Caption: can Allah still **FORGIVE** me? · SFX: pop
 **0:07 · SPLIT**
 > He killed ninety-nine people.
 
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 3470:
+
+رَجُلٌ قَتَلَ تِسْعَةً وَتِسْعِينَ إِنْسَانًا
+
+
 GRAPHIC: the number 99 counts up fast and stops dead.
 
 **0:09 · DOUBT beat**
@@ -88,6 +93,11 @@ GRAPHIC: 99 ticks to **100** in red. SFX: low thud.
 **0:18 · ANSWER**
 > He asked again, and found a scholar. The scholar said, who can stand between you and repentance? Leave your town. Go to a land where people worship Allah.
 
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2766:
+
+وَمَنْ يَحُولُ بَيْنَهُ وَبَيْنَ التَّوْبَةِ انْطَلِقْ إِلَى أَرْضِ كَذَا وَكَذَا فَإِنَّ بِهَا أُنَاسًا يَعْبُدُونَ اللَّهَ
+
+
 GRAPHIC: two dots, TOWN on the left and LAND on the right. A dotted path draws between them.
 
 **0:27 · DOUBT beat**
@@ -96,6 +106,11 @@ GRAPHIC: two dots, TOWN on the left and LAND on the right. A dotted path draws b
 **0:28 · ANSWER**
 > He died halfway. And the angels of mercy and the angels of punishment argued over him. So they measured the road. He was closer to the good land by one hand span. And Allah forgave him.
 
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 3470:
+
+فَوُجِدَ إِلَى هَذِهِ أَقْرَبُ بِشِبْرٍ، فَغُفِرَ لَهُ
+
+
 GRAPHIC: a ruler measures the path. The marker lands a hair past the midpoint. Label: **1 HAND SPAN**.
 
 **0:42 · FULL · ANSWER (close)**
@@ -103,12 +118,19 @@ GRAPHIC: a ruler measures the path. The marker lands a hair past the midpoint. L
 
 VERSE CARD (silent, under the closing line): Quran 39:53 — *"Do not despair of the mercy of Allah."*
 
+ARABIC ON SCREEN — Quran 39:53:
+
+قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
 - **Hadith (the story):** Ṣaḥīḥ al-Bukhārī 3470; Ṣaḥīḥ Muslim 2766, narrated by Abū Saʿīd al-Khudrī. Graded ṣaḥīḥ (agreed upon). Tags on screen at 0:07 and 0:28.
 - **Quran (verse card):** 39:53, *"Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful."*
-- **Supporting hadith:** *"Every son of Adam sins, and the best of those who sin are those who repent."* Jāmiʿ at-Tirmidhī 2499 and Sunan Ibn Mājah 4251, narrated by Anas. Graded ḥasan.
+- **Supporting hadith:** *"Allah stretches out His hand at night to accept the repentance of the one who sinned by day, and stretches out His hand by day to accept the repentance of the one who sinned by night, until the sun rises from the west."* Ṣaḥīḥ Muslim 2759, narrated by Abū Mūsā. Graded ṣaḥīḥ.
+  Arabic: إِنَّ اللَّهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا
+- **Wording note:** the "scholar" and *"who can stand between him and repentance… people who worship Allah"* come from Muslim 2766. Bukhārī 3470 has only "a man told him to go to such-and-such village". The script follows Muslim's fuller wording, and both are cited.
 
 ---
 
@@ -126,10 +148,20 @@ Caption: am I **FAILING**? · SFX: pop
 **0:09 · SPLIT**
 > Nūḥ, ʿalayhis-salām. The Quran says he stayed among his people a thousand years minus fifty. Nine hundred and fifty years.
 
+ARABIC ON SCREEN — Quran 29:14:
+
+فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًۭا
+
+
 GRAPHIC: **950** stamps down hard. SFX: thud.
 
 **0:17 · ANSWER**
 > Calling them night and day. In public, and in private.
+
+ARABIC ON SCREEN — Quran 71:5:
+
+قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًۭا وَنَهَارًۭا
+
 
 GRAPHIC: a sun and moon cycle across the canvas, faster and faster.
 
@@ -139,10 +171,24 @@ GRAPHIC: a sun and moon cycle across the canvas, faster and faster.
 **0:22 · ANSWER**
 > Allah says: only a few.
 
+ARABIC ON SCREEN — Quran 11:40:
+
+وَمَآ ءَامَنَ مَعَهُۥٓ إِلَّا قَلِيلٌۭ
+
+
 GRAPHIC: a huge grid of grey dots. Only a handful turn red.
 
 **0:25 · ANSWER**
 > Nine and a half centuries, and a few people. By your scoreboard, that's a failure. Now look at Allah's. When Allah mentions the covenant He took from the prophets, He names five. Muhammad ﷺ, Nūḥ, Ibrāhīm, Mūsā and ʿĪsā. Nūḥ is on that list.
+
+ARABIC ON SCREEN — Quran 33:7:
+
+وَإِذْ أَخَذْنَا مِنَ ٱلنَّبِيِّۦنَ مِيثَٰقَهُمْ وَمِنكَ وَمِن نُّوحٍۢ وَإِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَى ٱبْنِ مَرْيَمَ
+
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 5752 (tag only, not spoken):
+
+عُرِضَتْ عَلَىَّ الأُمَمُ فَجَعَلَ يَمُرُّ النَّبِيُّ مَعَهُ الرَّجُلُ وَالنَّبِيُّ مَعَهُ الرَّجُلاَنِ، وَالنَّبِيُّ مَعَهُ الرَّهْطُ، وَالنَّبِيُّ لَيْسَ مَعَهُ أَحَدٌ
+
 
 GRAPHIC: a scoreboard labelled RESULTS flips over to read **DELIVERED ✓**.
 
@@ -151,6 +197,11 @@ GRAPHIC: a scoreboard labelled RESULTS flips over to read **DELIVERED ✓**.
 
 **0:44 · FULL · ANSWER (close)**
 > Not results. Delivery. Allah told our Prophet ﷺ, your duty is only to convey. Results belong to Allah. So stop asking, is it working? Ask, did I deliver it?
+
+ARABIC ON SCREEN — Quran 42:48 (also the verse card):
+
+إِنْ عَلَيْكَ إِلَّا ٱلْبَلَٰغُ
+
 
 VERSE CARD (silent, under the closing line): Quran 42:48 — *"Your duty is only to convey."*
 
@@ -185,10 +236,20 @@ GRAPHIC: a camel outline with a loose rope, and two buttons: TIE / LEAVE.
 **0:18 · ANSWER**
 > Tie her, and trust.
 
+ARABIC ON SCREEN — Jāmiʿ at-Tirmidhī 2517:
+
+يَا رَسُولَ اللَّهِ أَعْقِلُهَا وَأَتَوَكَّلُ أَوْ أُطْلِقُهَا وَأَتَوَكَّلُ قَالَ: اعْقِلْهَا وَتَوَكَّلْ
+
+
 GRAPHIC: the TIE button presses and the rope knots to a post. SFX: click.
 
 **0:20 · ANSWER**
 > Notice the order. Tie first. Then trust. Allah says the same. When you've decided, put your trust in Allah.
+
+ARABIC ON SCREEN — Quran 3:159:
+
+فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ
+
 
 **0:23 · DOUBT beat**
 > But if you tied it, what are you trusting Allah for?
@@ -203,13 +264,19 @@ GRAPHIC: the rope frays and snaps. The camel stays.
 
 VERSE CARD (silent, under the closing line): Quran 65:3 — *"Whoever relies upon Allah, He is sufficient for him."*
 
+ARABIC ON SCREEN — Quran 65:3:
+
+وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
-- **Hadith (the camel):** *"Tie her, and rely [upon Allah]."* Jāmiʿ at-Tirmidhī 2517, narrated by Anas ibn Mālik. Al-Albānī graded it ḥasan; at-Tirmidhī himself called it gharīb. Ibn Ḥibbān also reports it, via ʿAmr ibn Umayyah. Don't call it Bukhārī.
+- **Hadith (the camel):** *"Tie her, and rely [upon Allah]."* Jāmiʿ at-Tirmidhī 2517, narrated by Anas ibn Mālik. **Grading is mixed; disclose it if asked.** At-Tirmidhī called this chain gharīb, and Yaḥyā al-Qaṭṭān called it munkar. It is graded **ḥasan** by al-Albānī, Aḥmad Shākir and Zubair ʿAlī Zaʾī on the strength of the supporting narration from ʿAmr ibn Umayyah (Ibn Ḥibbān). Don't call it Bukhārī.
 - **Quran (spoken):** 3:159, *"…And when you have decided, then rely upon Allah. Indeed, Allah loves those who rely upon Him."* This is the "tie first, then trust" order from the Quran itself.
 - **Quran (verse card):** 65:3, *"…And whoever relies upon Allah, then He is sufficient for him."*
-- **Supporting hadith:** *"If you relied upon Allah as He should be relied upon, He would provide for you as He provides for the birds: they go out hungry in the morning and return full in the evening."* Jāmiʿ at-Tirmidhī 2344 and Sunan Ibn Mājah 4164, narrated by ʿUmar. At-Tirmidhī graded it ḥasan ṣaḥīḥ. Note that the birds go out.
+- **Supporting hadith:** *"If you relied upon Allah as He should be relied upon, He would provide for you as He provides for the birds: they go out hungry in the morning and return full in the evening."* Jāmiʿ at-Tirmidhī 2344 and Sunan Ibn Mājah 4164, narrated by ʿUmar. At-Tirmidhī: ḥasan ṣaḥīḥ; al-Albānī: ṣaḥīḥ. Note that the birds go out.
+  Arabic: لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا
 
 ---
 
@@ -232,6 +299,11 @@ GRAPHIC: two stick figures; one flips the other. SFX: thud.
 **0:16 · ANSWER**
 > Then the Prophet ﷺ said, the strong one is not the one who throws people down.
 
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 6114 · Ṣaḥīḥ Muslim 2609:
+
+لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ
+
+
 **0:21 · DOUBT beat**
 > So who is?
 
@@ -253,12 +325,17 @@ GRAPHIC: a ring outline with one figure in it; the jagged red shape is inside th
 
 VERSE CARD (silent, under the closing line): Quran 3:134 — *"…who restrain anger and pardon people."*
 
+ARABIC ON SCREEN — Quran 3:134:
+
+ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
 - **Hadith (spoken):** *"The strong one is not the one who throws people down. The strong one is the one who controls himself when angry."* Ṣaḥīḥ al-Bukhārī 6114; Ṣaḥīḥ Muslim 2609, narrated by Abū Hurayrah. Graded ṣaḥīḥ (agreed upon).
 - **Quran (verse card):** 3:134, *"Who spend in ease and hardship, who restrain anger and pardon people, and Allah loves the doers of good."*
-- **Supporting hadith:** a man asked the Prophet ﷺ for advice. He said, *"Do not become angry,"* and repeated it several times. Ṣaḥīḥ al-Bukhārī 6116, narrated by Abū Hurayrah.
+- **Supporting hadith:** a man asked the Prophet ﷺ for advice. He said, *"Do not become angry,"* and repeated it several times. Ṣaḥīḥ al-Bukhārī 6116, narrated by Abū Hurayrah. Arabic: لاَ تَغْضَبْ
 
 ---
 
@@ -275,6 +352,11 @@ Caption: is Allah even **LISTENING**? · SFX: pop
 
 **0:09 · SPLIT**
 > Every duʿāʾ, as long as there's no sin in it and no cutting of family ties, gets one of three answers.
+
+ARABIC ON SCREEN — Musnad Aḥmad 11133:
+
+مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ وَلَا قَطِيعَةُ رَحِمٍ إِلَّا أَعْطَاهُ اللهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا. قَالُوا: إِذًا نُكْثِرُ. قَالَ: اللهُ أَكْثَرُ
+
 
 GRAPHIC: one envelope splits into three paths: 1, 2, 3.
 
@@ -304,12 +386,18 @@ GRAPHIC: path 3. A falling block swerves away from a small dot. SFX: whoosh.
 
 VERSE CARD (silent, under the closing line): Quran 40:60 — *"Call upon Me; I will respond to you."*
 
+ARABIC ON SCREEN — Quran 40:60:
+
+وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
 - **Hadith (spoken):** the three outcomes of duʿāʾ. Musnad Aḥmad 11133, narrated by Abū Saʿīd al-Khudrī; also al-Adab al-Mufrad 710. Al-Arnaʾūṭ graded it jayyid, and al-Albānī graded it ṣaḥīḥ. It is **not** in Ṣaḥīḥ al-Bukhārī; don't tag it as Bukhārī. The closing line rests on the hadith's own condition (no sin, no cutting of ties), which is spoken at 0:09. Keep it there.
 - **Quran (verse card):** 40:60, *"And your Lord says: Call upon Me; I will respond to you."*
-- **Quran (supporting, for the description):** 2:216, *"…Perhaps you dislike a thing and it is good for you, and perhaps you love a thing and it is bad for you. And Allah knows, while you do not know."* This is the "you never see what missed you" line in the Quran's own words.
+- **Quran (supporting, for the description):** 2:216, *"…Perhaps you dislike a thing and it is good for you, and perhaps you love a thing and it is bad for you. And Allah knows, while you do not know."* **Context:** the verse opens with the command to fight. The mufassirūn read this closing principle as general, but quote it as "a principle in 2:216", not as a verse "about duʿāʾ".
+  Arabic: وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًۭٔا وَهُوَ خَيْرٌۭ لَّكُمْ ۖ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًۭٔا وَهُوَ شَرٌّۭ لَّكُمْ ۗ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ
 
 ---
 
@@ -327,6 +415,11 @@ Caption: waiting to **PUNISH** me · SFX: pop
 **0:10 · SPLIT**
 > Captives had been brought in. Among them, a woman, searching. Every time she found a little child, she grabbed it, held it to her chest, and fed it.
 
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2754:
+
+فَإِذَا امْرَأَةٌ مِنَ السَّبْىِ تَبْتَغِي إِذَا وَجَدَتْ صَبِيًّا فِي السَّبْىِ أَخَذَتْهُ فَأَلْصَقَتْهُ بِبَطْنِهَا وَأَرْضَعَتْهُ
+
+
 GRAPHIC: a crowd of grey outlines. One red outline moves through it, searching. Each time it reaches a small outline, it pulls it close.
 
 **0:20 · DOUBT beat**
@@ -335,10 +428,24 @@ GRAPHIC: a crowd of grey outlines. One red outline moves through it, searching. 
 **0:22 · ANSWER**
 > The hadith doesn't say. What it does tell us is what the Prophet ﷺ asked his companions. Would this woman throw her child into a fire?
 
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2754:
+
+أَتَرَوْنَ هَذِهِ الْمَرْأَةَ طَارِحَةً وَلَدَهَا فِي النَّارِ
+
+
 GRAPHIC: a single flame, far off to one side.
 
 **0:29 · ANSWER**
 > They said, no. Not while she has any power to stop it. Then he said, Allah is more merciful to His servants than this woman is to her child.
+
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2754 (the companions):
+
+لاَ وَاللَّهِ وَهِيَ تَقْدِرُ عَلَى أَنْ لاَ تَطْرَحَهُ
+
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2754 · Ṣaḥīḥ al-Bukhārī 5999:
+
+لَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا
+
 
 GRAPHIC: the red outline glows, then a vast soft light fills the whole canvas and dwarfs it.
 
@@ -347,12 +454,19 @@ GRAPHIC: the red outline glows, then a vast soft light fills the whole canvas an
 
 VERSE CARD (silent, under the closing line): Quran 7:156 — *"My mercy encompasses all things."*
 
+ARABIC ON SCREEN — Quran 7:156:
+
+وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍۢ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
 - **Hadith (the story):** Ṣaḥīḥ al-Bukhārī 5999; Ṣaḥīḥ Muslim 2754, narrated by ʿUmar ibn al-Khaṭṭāb. Graded ṣaḥīḥ (agreed upon). The text doesn't say whether she found her own child, so the script leaves that open on purpose. Don't add a reunion.
 - **Quran (verse card):** 7:156, *"…My mercy encompasses all things."*
-- **Supporting hadith:** *"Allah divided mercy into one hundred parts. He kept ninety-nine with Himself and sent down one part to the earth. From that one part, creatures show mercy to each other, so that a mare lifts her hoof away from her foal for fear of hurting it."* Ṣaḥīḥ al-Bukhārī 6000; Ṣaḥīḥ Muslim 2752, narrated by Abū Hurayrah. A strong pinned comment: the mother in the video is one part of a hundred.
+- **Supporting hadith:** *"Allah divided mercy into one hundred parts. He kept ninety-nine with Himself and sent down one part to the earth. From that one part, creatures show mercy to each other, so that a mare lifts her hoof away from her foal for fear of hurting it."* Ṣaḥīḥ al-Bukhārī 6000; Ṣaḥīḥ Muslim 2752, narrated by Abū Hurayrah.
+  Arabic (Bukhārī 6000): جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ
+  A strong pinned comment: the mother in the video is one part of a hundred.
 
 ---
 
@@ -361,6 +475,11 @@ VERSE CARD (silent, under the closing line): Quran 7:156 — *"My mercy encompas
 
 **0:00 · FULL · DOUBT**
 > My good deeds are so small. A bit of sadaqah. A smile. Does any of it actually count?
+
+ARABIC ON SCREEN — Ṣaḥīḥ Muslim 2626 (tag only, not spoken):
+
+لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ
+
 
 Caption: does it actually **COUNT**? · SFX: pop
 
@@ -377,6 +496,11 @@ GRAPHIC: a circular well, with a small dog outline circling it and slowing down.
 
 **0:21 · ANSWER**
 > So she takes off her shoe, draws water up with it, and lets the dog drink.
+
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 3467:
+
+بَيْنَمَا كَلْبٌ يُطِيفُ بِرَكِيَّةٍ كَادَ يَقْتُلُهُ الْعَطَشُ، إِذْ رَأَتْهُ بَغِيٌّ مِنْ بَغَايَا بَنِي إِسْرَائِيلَ، فَنَزَعَتْ مُوقَهَا فَسَقَتْهُ، فَغُفِرَ لَهَا بِهِ
+
 
 GRAPHIC: a shoe lowered on a line, then brought back up, dripping. SFX: drip.
 
@@ -395,6 +519,11 @@ GRAPHIC: **FORGIVEN** writes itself in red.
 > You're waiting to do something big for Allah. She had a shoe, and a well. So what's your shoe today?
 
 VERSE CARD (silent, under the closing line): Quran 99:7 — *"Whoever does an atom's weight of good will see it."*
+
+ARABIC ON SCREEN — Quran 99:7:
+
+فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ
+
 
 → 1s silence → follow card. Pin a comment: "What's your shoe today? 👇"
 
@@ -419,6 +548,11 @@ Caption: where's the **EASE**? · SFX: pop
 **0:09 · SPLIT**
 > Sūrat ash-Sharḥ. Fa inna maʿal-ʿusri yusrā. Inna maʿal-ʿusri yusrā. Twice.
 
+ARABIC ON SCREEN — Quran 94:5–6:
+
+فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا
+
+
 GRAPHIC: a verified-mushaf image of 94:5–6, with the two lines stacked.
 
 **0:16 · DOUBT beat**
@@ -435,6 +569,15 @@ GRAPHIC: **AL-ʿUSR** is highlighted in both lines and joined by one bracket. **
 **0:35 · ANSWER**
 > ʿUmar ibn al-Khaṭṭāb wrote this to Abū ʿUbaydah, when an army was gathering against him. One hardship will never overpower two eases. And even inside the hardship, the Prophet ﷺ said, a thorn that pricks a Muslim, Allah wipes away some of his sins with it.
 
+ARABIC ON SCREEN — Muwaṭṭaʾ Mālik 21:6 (ʿUmar's letter):
+
+مَهْمَا يَنْزِلْ بِعَبْدٍ مُؤْمِنٍ مِنْ مُنْزَلِ شِدَّةٍ يَجْعَلِ اللَّهُ بَعْدَهُ فَرَجًا وَإِنَّهُ لَنْ يَغْلِبَ عُسْرٌ يُسْرَيْنِ
+
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 5641:
+
+مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلاَ وَصَبٍ وَلاَ هَمٍّ وَلاَ حُزْنٍ وَلاَ أَذًى وَلاَ غَمٍّ حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلاَّ كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ
+
+
 GRAPHIC: a scale with one black weight against two red weights. The red side wins.
 
 **0:43 · FULL · ANSWER (close)**
@@ -442,14 +585,21 @@ GRAPHIC: a scale with one black weight against two red weights. The red side win
 
 VERSE CARD (silent, under the closing line): Quran 65:7 — *"Allah will bring about, after hardship, ease."*
 
+ARABIC ON SCREEN — Quran 65:7:
+
+سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍۢ يُسْرًۭا
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
 - **Quran (spoken):** 94:5–6. The definite/indefinite reading is in the classical tafāsīr (Ibn Kathīr; Maʿārif al-Qurʾān on 94:5–6).
 - **Quran (verse card):** 65:7, *"…Allah will bring about, after hardship, ease."*
-- **Hadith (spoken):** *"No fatigue, illness, worry, grief, harm or distress befalls a Muslim, even a thorn that pricks him, except that Allah expiates some of his sins by it."* Ṣaḥīḥ al-Bukhārī 5641–5642; Ṣaḥīḥ Muslim 2573, narrated by Abū Saʿīd al-Khudrī and Abū Hurayrah. Graded ṣaḥīḥ.
+- **Hadith (spoken):** *"No fatigue, illness, worry, grief, harm or distress befalls a Muslim, even a thorn that pricks him, except that Allah expiates some of his sins by it."* Ṣaḥīḥ al-Bukhārī 5641–5642, narrated by Abū Saʿīd al-Khudrī and Abū Hurayrah. Graded ṣaḥīḥ. **Correction:** Muslim 2573 (same Companions) does *not* mention the thorn. Muslim's thorn wording is **2572**, narrated by ʿĀʾishah: *"No Muslim is pricked by a thorn or anything greater except that a rank is written for him by it and a sin is erased from him by it."*
+  Arabic (Muslim 2572): مَا مِنْ مُسْلِمٍ يُشَاكُ شَوْكَةً فَمَا فَوْقَهَا إِلاَّ كُتِبَتْ لَهُ بِهَا دَرَجَةٌ وَمُحِيَتْ عَنْهُ بِهَا خَطِيئَةٌ
 - **Supporting hadith:** *"How wonderful is the affair of the believer… if something good happens to him he is grateful, and that is good for him; if hardship befalls him he is patient, and that is good for him."* Ṣaḥīḥ Muslim 2999, narrated by Ṣuhayb.
-- **Athar (spoken):** ʿUmar's letter is in Muwaṭṭaʾ Mālik, Book of Jihād (21:6), via Zayd ibn Aslam. That chain is broken, so keep it as "ʿUmar wrote", never as words of the Prophet ﷺ.
+  Arabic: عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ
+- **Athar (spoken):** Muwaṭṭaʾ Mālik, Book of Jihād 21:6 (no. 964 in Yaḥyā's recension). Abū ʿUbaydah wrote to ʿUmar about the Byzantine armies massing, and ʿUmar replied: *"Whatever hardship befalls a believing servant, Allah will make relief after it, and one hardship will never overcome two eases."* Mālik's chain runs through Zayd ibn Aslam, who did not meet ʿUmar. Salīm al-Hilālī nevertheless grades the report mawqūf ṣaḥīḥ (authentic as ʿUmar's words). Keep it as "ʿUmar wrote", never as words of the Prophet ﷺ.
 
 ---
 
@@ -475,10 +625,20 @@ GRAPHIC: three black layers stack, one on each word. No figure inside.
 **0:19 · ANSWER**
 > Lā ilāha illā anta, subḥānaka, innī kuntu minaẓ-ẓālimīn. There is no god but You. Glory be to You. I was among the wrongdoers.
 
+ARABIC ON SCREEN — Quran 21:87:
+
+فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ
+
+
 GRAPHIC: a verified-mushaf image of 21:87 (the duʿāʾ portion) rises out of the dark.
 
 **0:29 · ANSWER**
 > He didn't ask to get out. And Allah says, so We answered him, and saved him from the distress. And thus do We save the believers.
+
+ARABIC ON SCREEN — Quran 21:88:
+
+فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُۨجِى ٱلْمُؤْمِنِينَ
+
 
 GRAPHIC: the three dark layers peel away one at a time; light enters.
 
@@ -488,10 +648,20 @@ GRAPHIC: the three dark layers peel away one at a time; light enters.
 **0:39 · ANSWER**
 > That includes you. The Prophet ﷺ said no Muslim calls on Allah with these words for anything, except that Allah answers him.
 
+ARABIC ON SCREEN — Jāmiʿ at-Tirmidhī 3505:
+
+دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ. فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلاَّ اسْتَجَابَ اللَّهُ لَهُ
+
+
 **0:46 · FULL · ANSWER (close)**
 > So tonight, wherever your whale is, say them.
 
 VERSE CARD (silent, under the closing line): Quran 37:143–144 — *"Had he not been of those who glorify Allah, he would have remained in its belly until the Day they are resurrected."*
+
+ARABIC ON SCREEN — Quran 37:143–144:
+
+فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ ۝ لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ
+
 
 → 1s silence → follow card
 
@@ -515,12 +685,12 @@ Caption: is it too **LATE**? · SFX: pop
 > How fast do you think He'll come to you?
 
 **0:09 · SPLIT**
-> Allah says, in a hadith qudsī: if My servant comes a hand span closer to Me, I come an arm's length closer to him.
+> Allah says, in a hadith qudsī: if My servant comes a hand span closer to Me, I come a forearm's length closer to him.
 
 GRAPHIC: two dots far apart. The left dot moves a tiny step; the right dot moves a longer one.
 
 **0:16 · ANSWER**
-> If he comes an arm's length, I come the length of two outstretched arms.
+> If he comes a forearm's length, I come the length of two outstretched arms.
 
 GRAPHIC: again, a small step and a bigger step.
 
@@ -530,21 +700,40 @@ GRAPHIC: again, a small step and a bigger step.
 **0:21 · ANSWER**
 > If he comes to Me walking, I come to him running.
 
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 7405 · Ṣaḥīḥ Muslim 2675:
+
+وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً
+
+
 GRAPHIC: the left dot walks; the right dot closes the remaining distance in one fast sweep. SFX: whoosh.
 
 **0:25 · ANSWER**
 > You're worried about the distance. Look at who's covering most of it. The Prophet ﷺ said Allah is happier with your repentance than a man who finds his lost camel in the desert. And the hadith qudsī begins with, I am as My servant thinks of Me.
+
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 6309:
+
+اللَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ، وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلاَةٍ
+
+ARABIC ON SCREEN — Ṣaḥīḥ al-Bukhārī 7405:
+
+أَنَا عِنْدَ ظَنِّ عَبْدِي بِي
+
 
 **0:33 · FULL · ANSWER (close)**
 > So what do you think of Him? Take one hand span today. Two rakʿahs. One page. Then keep walking.
 
 VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I respond to the call of the caller when he calls upon Me."*
 
+ARABIC ON SCREEN — Quran 2:186:
+
+وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ
+
+
 → 1s silence → follow card
 
 **EVIDENCE**
-- **Hadith qudsī (spoken):** Ṣaḥīḥ al-Bukhārī 7405; Ṣaḥīḥ Muslim 2675, narrated by Abū Hurayrah. Graded ṣaḥīḥ (agreed upon). "Running" translates *harwalah* (to hasten). Don't explain the *how*. The meaning everyone agrees on is that Allah's response is greater than the servant's approach.
-- **Hadith (spoken):** *"Allah is more pleased with the repentance of His servant than any of you would be on finding his camel, after losing it in the desert."* Ṣaḥīḥ al-Bukhārī 6309 (Anas); Ṣaḥīḥ Muslim 2747 (longer wording: the camel carried his food and water).
+- **Hadith qudsī (spoken):** Ṣaḥīḥ al-Bukhārī 7405; Ṣaḥīḥ Muslim 2675, narrated by Abū Hurayrah. Graded ṣaḥīḥ (agreed upon). "Forearm's length" is *dhirāʿ* (a cubit), and "two outstretched arms" is *bāʿ*. "Running" translates *harwalah* (to hasten). Don't explain the *how*. The meaning everyone agrees on is that Allah's response is greater than the servant's approach.
+- **Hadith (spoken):** *"Allah is more pleased with the repentance of His servant than any of you would be on finding his camel, after losing it in the desert."* Ṣaḥīḥ al-Bukhārī 6309 (Anas); Ṣaḥīḥ Muslim 2747 (longer wording: the camel carried his food and water). "Happier" translates *afraḥ*.
 - **Quran (verse card):** 2:186, *"And when My servants ask you about Me, indeed I am near. I respond to the call of the caller when he calls upon Me."*
 - Ousama's own Reel also quotes "I am as My servant thinks of Me", so keep Ahmed's closing line his own (as written) and don't echo Ousama's.
 
@@ -556,12 +745,12 @@ VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I resp
 |---|---|---|---|
 | 01 | 99 killed, monk, 100th, scholar, hand-span measurement | Bukhārī 3470, Muslim 2766 | Ṣaḥīḥ (both) |
 | 02 | 950 years; night and day; few believed; named in the covenant | Q 29:14, 71:5–9, 11:40, 33:7 | Quran |
-| 03 | "Tie her and trust" | Tirmidhī 2517 | Ḥasan (al-Albānī); at-Tirmidhī: gharīb |
+| 03 | "Tie her and trust" | Tirmidhī 2517 | Ḥasan via supporting chain (al-Albānī, Shākir); at-Tirmidhī: gharīb; al-Qaṭṭān: munkar |
 | 04 | The strong one controls himself when angry | Bukhārī 6114, Muslim 2609 | Ṣaḥīḥ (both) |
 | 05 | Three outcomes of duʿāʾ | Aḥmad 11133; Adab al-Mufrad 710 | Jayyid / ṣaḥīḥ; not in Ṣaḥīḥ al-Bukhārī |
 | 06 | Mother among the captives | Bukhārī 5999, Muslim 2754 | Ṣaḥīḥ (both) |
 | 07 | Prostitute, dog, shoe, forgiven | Bukhārī 3467, Muslim 2245 | Ṣaḥīḥ (both) |
-| 08 | One hardship, two eases; ʿUmar's letter | Q 94:5–6; Muwaṭṭaʾ 21:6 | Grammar: classical tafsīr. Letter: mursal, attributed to ʿUmar only |
+| 08 | One hardship, two eases; ʿUmar's letter | Q 94:5–6; Muwaṭṭaʾ 21:6 | Grammar: classical tafsīr. Letter: mawqūf ṣaḥīḥ (al-Hilālī), Mālik's chain broken; ʿUmar's words only |
 | 09 | Yūnus's duʿāʾ; "no Muslim calls with it…" | Q 21:87–88; Tirmidhī 3505 | Ṣaḥīḥ (al-Albānī, Darussalam) |
 | 10 | Hand span / arm / walking-running | Bukhārī 7405, Muslim 2675 | Ṣaḥīḥ (both) |
 
@@ -569,14 +758,14 @@ VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I resp
 
 | # | Quran (verse card) | Extra hadith | Grade |
 |---|---|---|---|
-| 01 | 39:53 | Tirmidhī 2499 / Ibn Mājah 4251 (every son of Adam sins) | Ḥasan |
+| 01 | 39:53 | Muslim 2759 (Allah stretches out His hand) | Ṣaḥīḥ |
 | 02 | 42:48 (also spoken) | Bukhārī 5752, Muslim 220 (a prophet with no one) | Ṣaḥīḥ |
-| 03 | 65:3 (+ 3:159 spoken) | Tirmidhī 2344 (the birds) | Ḥasan ṣaḥīḥ (at-Tirmidhī) |
+| 03 | 65:3 (+ 3:159 spoken) | Tirmidhī 2344 (the birds) | Ṣaḥīḥ (al-Albānī); ḥasan ṣaḥīḥ (at-Tirmidhī) |
 | 04 | 3:134 | Bukhārī 6116 ("do not become angry") | Ṣaḥīḥ |
 | 05 | 40:60 (+ 2:216 in description) | — (main hadith is Aḥmad 11133) | — |
 | 06 | 7:156 | Bukhārī 6000, Muslim 2752 (mercy in 100 parts) | Ṣaḥīḥ |
 | 07 | 99:7 | Muslim 2626 (cheerful face) | Ṣaḥīḥ |
-| 08 | 65:7 | Bukhārī 5641–5642, Muslim 2573 (thorn, spoken); Muslim 2999 | Ṣaḥīḥ |
+| 08 | 65:7 | Bukhārī 5641–5642, Muslim 2572 (thorn, spoken); Muslim 2999 | Ṣaḥīḥ |
 | 09 | 37:143–144 | — (main hadith is Tirmidhī 3505) | — |
 | 10 | 2:186 | Bukhārī 6309, Muslim 2747 (lost camel, spoken) | Ṣaḥīḥ |
 
@@ -611,3 +800,51 @@ VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I resp
 - **TikTok:** cover text on the first frame. Caption = the title question plus 3–5 hashtags (#islam #muslim #deen #hadith #islamicreminder).
 - **Reels:** the same edit. Cover text as the cover, and the first line of the caption is the doubt line.
 - **YouTube Shorts:** put the source line in the description. That's your answer when someone challenges you in the comments.
+
+---
+
+## AUDIT REPORT — accuracy and compliance (pack 01, v3)
+
+### A. Accuracy: what was checked
+- **Quran:** all 19 verses cited were checked against the Uthmani text and Saheeh International. Every reference and every English rendering in the scripts matches its verse. The English is a meaning-translation adapted from Saheeh International; say so in descriptions ("translation adapted from Saheeh International").
+- **Hadith:** all 26 hadith references were checked against the Arabic and English of the collection. Every spoken detail was matched to the narration text.
+- **Runtimes:** spoken copy is unchanged except one word in script 10 (word count identical). All ten are still 55–60s.
+
+### B. Corrections made in this version
+| # | Issue found | Fix |
+|---|---|---|
+| 08 | The thorn hadith was cited as **Muslim 2573**, but that narration mentions worry and illness, not a thorn | Cited as Bukhārī 5641–5642, with Muslim **2572** (ʿĀʾishah) for the thorn wording |
+| 01 | Supporting hadith Tirmidhī 2499 has a **disputed grade** (ḥasan per al-Albānī, ḍaʿīf per Zubair ʿAlī Zaʾī, gharīb per at-Tirmidhī) | Replaced with **Muslim 2759**, which is ṣaḥīḥ with no dispute |
+| 10 | *Dhirāʿ* was translated "an arm's length" | Changed to "a **forearm's** length" (a cubit). *Bāʿ* stays "two outstretched arms" |
+| 08 | ʿUmar's letter: the direction of the letters and the grading were imprecise | Abū ʿUbaydah wrote first and ʿUmar replied (matches the script). Graded mawqūf ṣaḥīḥ (al-Hilālī), with Mālik's own chain broken |
+| 03 | "Tie your camel": the grading note was incomplete | Now discloses al-Qaṭṭān's "munkar" and at-Tirmidhī's "gharīb", and the ḥasan grade via the supporting chain |
+| 03 | Tirmidhī 2344 grade | Al-Albānī: ṣaḥīḥ, added |
+| 01 | The "scholar" and "who can stand between him and repentance" wording | Labelled as Muslim 2766 (Bukhārī has only "a man") |
+| 05 | 2:216 sits in the verse about fighting | Context note added. Quote it as a general principle, not as a verse "about duʿāʾ" |
+
+### C. Still to verify by hand (not checkable from source data here)
+1. **Musnad Aḥmad 11133 (script 05).** The Arabic was assembled from hadithunlocked.com, which shows it in fragments. Confirm it against a printed Musnad or sunnah.com before using it on screen. The grade (isnād jayyid per al-Arnaʾūṭ; al-Ḥākim authenticated it) is from that page.
+2. **"Three darknesses" (script 09).** The attribution to Ibn Masʿūd and Ibn ʿAbbās is from Tafsīr Ibn Kathīr on 21:87 but was not checked against the tafsīr text in this audit. If you can't confirm it, say "some of the early commentators said".
+3. **The definite/indefinite point (script 08).** It is confirmed in Maʿārif al-Qurʾān on 94:5–6. Ibn Kathīr's own wording was not checked.
+4. **Hadith numbering.** It follows the sunnah.com / Dār as-Salām numbering. Before a number goes on screen, open the sunnah.com page once and check it.
+
+### D. Islamic compliance
+- ✅ No depiction of any prophet or Companion, in any graphic.
+- ✅ ﷺ at every mention of the Prophet; ʿalayhis-salām for Nūḥ and Yūnus.
+- ✅ No fatwas. The scripts narrate and reflect; they issue no rulings.
+- ✅ No ḍaʿīf hadith. The one disputed narration (Tirmidhī 2517) is labelled with its full grading history.
+- ✅ Every invented line is Ahmed's own reflection and labelled as such (e.g. script 07, "nobody was watching").
+- ✅ Attributes of Allah (*harwalah*, "His hand" in Muslim 2759) are quoted, not explained. No *takyīf* (describing how), no *tashbīh* (likening Him to creation).
+- ✅ Music: vocals-only nasheed or none.
+- ⚠️ Script 07 says "prostitute" (the hadith's *baghiyy*). It is accurate and stays in the spoken line, but keep the word out of on-screen captions and hashtags (see E).
+
+### E. Platform compliance (TikTok · Instagram · YouTube)
+- **Violence (script 01).** Killing is mentioned in words only, and the graphic is a counter. This is educational religious storytelling, within all three platforms' rules. Don't add blood, weapons or sound effects of violence.
+- **Sexual content (script 07).** A non-explicit religious reference is allowed. To avoid automatic reach limits, caption the word as "a sinful woman" on screen. Keep "prostitute" in the voiceover only.
+- **Ousama Alshurafa and the SEO brothers.** Only their format is used. Never put "Ousama", "Alshurafa", "seo.bros" or "SEO brothers" in titles, tags, hashtags or thumbnails, and never use their footage, voice or face. That risks impersonation and misleading-metadata strikes. Build your own follow card; don't copy the "seo.bros" card design.
+- **Audio.** Use a nasheed you have the rights to, or one from the platform's own commercial library. A copyrighted nasheed will trigger Content ID claims on YouTube and muting on Instagram.
+- **Mushaf images.** Use a source whose licence allows reuse (for example, Quran.com/Tanzil text set in a font you're licensed to use). Don't screenshot a commercial app.
+- **AI disclosure.** Nothing here needs it if Ahmed films himself. If a synthetic voice or AI-generated footage is ever used, turn on YouTube's "altered or synthetic content" label and TikTok's AI-generated label.
+- **No medical or financial claims.** Script 05's "it was answered" and script 08's "outnumbered" are framed as religious teaching with the source on screen, which is fine.
+- **Kids.** Not "made for kids". Mark every upload "No, it's not made for kids" on YouTube (themes: killing, captives, sin).
+
