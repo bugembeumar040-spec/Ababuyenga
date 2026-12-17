@@ -1,377 +1,492 @@
-# BROTHER AHMED ABDULLAH — SCRIPTS PACK 01
+# BROTHER AHMED ABDULLAH — SCRIPTS PACK 01 (v2, shooting scripts)
 10 Shorts · TikTok / Instagram Reels / YouTube Shorts · 9:16 · each under 60s
 
-**Voice:** Ousama Alshurafa's delivery: a question the audience already asks, a twist answer, one physical image, and a reframe to close.
-**Format:** @theseomethod "open and close loops": two voices, where every answer opens the next question.
+**Delivery** follows Ousama Alshurafa's own Reel (@ousama.alshurafa2, the "why would Allah create Jahannam?" video). He shoots solo and selfie-style. He voices the viewer's doubt himself, gives a curiosity pivot and the reframe, then a picture or story, then the text. He closes on one line, with no spoken CTA.
+
+**Engine** is the SEO brothers' open/close loops (@theseomethod). Every line answers something and opens something new, with split-screen animation underneath.
+
+**The merge:** Ahmed plays both of the SEO brothers' roles alone, the way Ousama does. Ousama gives the voice; the SEO brothers give the edit.
 
 ---
 
-## HOW THE FORMAT WORKS (read once)
+## THE FORMAT, ONCE (applies to all 10)
 
-**Two voices.**
-- **Q** is the questioner: a co-host, a friend, or a younger brother. He asks what the viewer is thinking, reacts honestly, and never teaches.
-- **AHMED** is you. You answer every question with a fact that raises the next question. Never answer fully until the last 10 seconds.
+### Two voices, one man
 
-No co-host? Record Q as on-screen text with a voice-note sound, or record yourself off-mic as Q. The loop structure still works.
+| | **DOUBT voice** (the viewer) | **ANSWER voice** (Ahmed) |
+|---|---|---|
+| Delivery | Glance just off-lens, as if repeating what someone asked you. A little quieter. | Straight down the lens. Warm, certain, smiling where it fits. |
+| Picture | Frame desaturated about 60%, with a slow 3% push | Full colour, locked |
+| Captions | Grey, with a red **?** icon popping beside them | White, with the key word in **RED** |
+| SFX | Soft "pop" on the ? | Whoosh on each graphic |
 
-**Layout (copied from the reference).**
-- **Top half:** podcast shot in a rounded card. Cut between Q and AHMED on every line, roughly every 1.5–3s.
-- **Bottom half:** off-white canvas with minimal black line animation and one red accent. Each script has its own `[GRAPHIC]` cues.
-- **Captions:** word-by-word, bold sans-serif, centred between the two halves, with the key word in red.
-- **Sound:** soft background bed (or none — see note below), a whoosh on each graphic, and a pop on each "?".
+Ahmed's own mid-story questions also use the DOUBT look, for one beat. Examples: "So what did he do?" and "Did he make it?" These are the SEO brothers' "wait, what?" moments, and they are the loops.
 
-**Hard rules for every graphic.**
-1. **Never depict a prophet**, the Prophet Muhammad ﷺ, or the Sahabah, not even as a stick figure or silhouette. Use objects instead: a well, a rope, a scale, a door, a path. Every cue below already follows this rule.
-2. Show Quran Arabic **only from a verified mushaf**, copied as an image or as Uthmani text. Never retype it.
-3. Write ﷺ on screen whenever the Prophet is mentioned. Say "ṣallā Allāhu ʿalayhi wa sallam" aloud, or at least "peace be upon him".
+### Layout: FULL → SPLIT → FULL
+1. **0:00–~0:08, FULL SCREEN selfie.** The doubt and the pivot, as in Ousama's Reel: close framing, eye contact, no graphics.
+2. **Story or loop section, SPLIT.** Ahmed goes into a rounded card in the top half. The bottom half is an off-white canvas with thin black line animation and one red accent, as in the SEO brothers' video. Each graphic lands on the word it illustrates.
+3. **Last line, back to FULL SCREEN.** The card expands and the animation clears. Ahmed delivers the closing line straight to camera. Keep the silence after it for 1s.
+4. **Last 1.5s, silent follow card.** The card pops in at the bottom ("Brother Ahmed Abdullah · Follow → Following") with a soft click. Ahmed never says "follow"; Ousama's ending stays intimate, and the card does the asking.
 
-**Music note.** Many in your audience avoid instrumental music. A vocals-only nasheed bed, or plain ambience with SFX, works for both groups and keeps you from losing them in the first second.
+### Shooting
+- Selfie or phone on a stand at eye level, with a plain curtain or wall behind, as Ousama does. Use window light or one soft lamp.
+- **Record each script in one continuous take.** Cut only for the DOUBT/ANSWER switch and the layout changes.
+- Captions: word-by-word, bold sans-serif. In FULL they sit in the lower third; in SPLIT they sit between the two halves.
 
-**Pace.** Measured at 150 words per minute (both hosts' lines counted). Measured runtimes:
-01 — 58s · 02 — 57s · 03 — 51s · 04 — 56s · 05 — 54s · 06 — 58s · 07 — 50s · 08 — 49s · 09 — 59s · 10 — 53s.
-Script 09 is the tightest. If you pause for the Arabic, the outro has to move fast, or cut "He glorified Allah and admitted his wrong."
+### Sound
+A soft, vocals-only nasheed hum under the voice, like the bed in Ousama's Reel. No instruments. Duck it 4dB under speech and let it swell slightly on the last line.
+
+### Hard rules
+1. **Never depict a prophet, the Prophet Muhammad ﷺ, or a Companion**, not even as a stick figure or silhouette. Every graphic below uses objects, dots or lines instead.
+2. Show Quran Arabic **only from a verified mushaf image**. Never retype it.
+3. Put ﷺ on screen at every mention. Saying it aloud is better still.
+4. Timings are estimates at 150 wpm. Re-time them to your recorded take before placing graphics.
+
+**Measured runtimes** (150 wpm, including 1s silence and the 1.5s follow card):
+01 — 59.7s · 02 — 55.7s · 03 — 50.5s · 04 — 59.3s · 05 — 58.5s · 06 — 59.7s · 07 — 56.9s · 08 — 49.3s · 09 — 58.1s · 10 — 52.5s.
+Scripts 01, 04 and 06 sit right at the limit. Don't add pauses there, or keep them for TikTok and Reels, where 60s isn't a wall.
 
 ---
 
 ## SCRIPT 01 — THE MAN WHO KILLED A HUNDRED
-**Theme:** tawbah · **Loop count:** 6
+**Theme:** tawbah · **Cover text:** HE KILLED 100 PEOPLE. THEN THIS HAPPENED.
 
-**Q:** Is there a sin Allah won't forgive?
-`[GRAPHIC: a single red "?" pops in the centre]`
+**0:00 · FULL · DOUBT**
+> If I've done something terrible, can Allah still forgive me?
 
-**AHMED:** Let me tell you about a man who killed ninety-nine people.
-`[GRAPHIC: the number 99 counts up fast, then stops]`
+Caption: can Allah still **FORGIVE** me? · SFX: pop
 
-**Q:** Ninety-nine?
+**0:04 · FULL · ANSWER (pivot)**
+> Let me answer with a man who crossed every line.
 
-**AHMED:** Ninety-nine. And he wanted to repent. So he asked a monk, "Can I be forgiven?" The monk said no.
+**0:07 · SPLIT**
+> He killed ninety-nine people.
 
-**Q:** So what did he do?
+GRAPHIC: the number 99 counts up fast and stops dead.
 
-**AHMED:** He killed the monk too. That's a hundred.
-`[GRAPHIC: 99 ticks to 100 in red]`
+**0:09 · DOUBT beat**
+> Ninety-nine?
 
-**Q:** He's finished.
+**0:10 · ANSWER**
+> Then he wanted to repent. So he asked a monk, can I be forgiven? The monk said no.
 
-**AHMED:** He asked again. This time, a scholar. The scholar said, "Who can stand between you and repentance? Leave this town. Go to a land where people worship Allah."
-`[GRAPHIC: two dots, TOWN on the left and LAND on the right, joined by a dotted path]`
+GRAPHIC: a door outline swings shut.
 
-**Q:** Did he make it?
+**0:15 · DOUBT beat**
+> So what did he do?
 
-**AHMED:** He died halfway. The angels of mercy and the angels of punishment argued over him.
+**0:16 · ANSWER**
+> He killed the monk. A hundred.
 
-**Q:** Who won?
+GRAPHIC: 99 ticks to **100** in red. SFX: low thud.
 
-**AHMED:** They measured the road. He was closer to the good land by one hand span. And he was forgiven.
-`[GRAPHIC: a ruler measures the path; the marker lands a hair past the midpoint; label: "1 HAND SPAN"]`
+**0:18 · ANSWER**
+> He asked again, and found a scholar. The scholar said, who can stand between you and repentance? Leave your town. Go to a land where people worship Allah.
 
-**AHMED:** A hundred lives, and a hand span of walking. You're not too far gone. You just haven't left your town yet. Follow for more.
+GRAPHIC: two dots, TOWN on the left and LAND on the right. A dotted path draws between them.
 
-**On-screen hook (first frame):** HE KILLED 100 PEOPLE. THEN THIS HAPPENED.
-**Title:** The Man Who Killed 100 People and Was Forgiven
-**Source:** Ṣaḥīḥ al-Bukhārī 3470; Ṣaḥīḥ Muslim 2766 (narrated by Abū Saʿīd al-Khudrī).
+**0:27 · DOUBT beat**
+> Did he make it?
+
+**0:28 · ANSWER**
+> He died halfway. And the angels of mercy and the angels of punishment argued over him. So they measured the road. He was closer to the good land by one hand span. And Allah forgave him.
+
+GRAPHIC: a ruler measures the path. The marker lands a hair past the midpoint. Label: **1 HAND SPAN**.
+
+**0:42 · FULL · ANSWER (close)**
+> A hundred lives, and a hand span of walking. You're not too far gone. You just haven't left your town yet.
+
+→ 1s silence → follow card
+
+**Source:** Ṣaḥīḥ al-Bukhārī 3470; Ṣaḥīḥ Muslim 2766 (Abū Saʿīd al-Khudrī).
 
 ---
 
 ## SCRIPT 02 — 950 YEARS, ALMOST NO RESULTS
-**Theme:** sincerity, judging yourself by Allah's measure · **Loop count:** 5
+**Theme:** sincerity in daʿwah · **Cover text:** 950 YEARS. ALMOST NO RESULTS.
 
-**Q:** How do you know if your daʿwah is working?
+**0:00 · FULL · DOUBT**
+> I've been giving daʿwah for years. My family, my friends. Nobody's changed. So am I failing?
 
-**AHMED:** You don't. And there's a prophet who proves it.
-`[GRAPHIC: a progress bar stuck at 1%]`
+Caption: am I **FAILING**? · SFX: pop
 
-**Q:** Which prophet?
+**0:06 · FULL · ANSWER (pivot)**
+> Before you answer that, look at the longest daʿwah in history.
 
-**AHMED:** Nūḥ, ʿalayhis-salām. The Quran says he stayed among his people a thousand years minus fifty.
+**0:09 · SPLIT**
+> Nūḥ, ʿalayhis-salām. The Quran says he stayed among his people a thousand years minus fifty. Nine hundred and fifty years.
 
-**Q:** Nine hundred and fifty years?
-`[GRAPHIC: "950" stamps down hard]`
+GRAPHIC: **950** stamps down hard. SFX: thud.
 
-**AHMED:** Calling them night and day, in public and in private. Allah tells us that in Sūrat Nūḥ.
+**0:17 · ANSWER**
+> Calling them night and day. In public, and in private.
 
-**Q:** So how many believed?
+GRAPHIC: a sun and moon cycle across the canvas, faster and faster.
 
-**AHMED:** Allah says: only a few.
-`[GRAPHIC: a huge grid of grey dots; only a handful turn red]`
+**0:21 · DOUBT beat**
+> So how many believed?
 
-**Q:** Nine and a half centuries for a few people? That's a failure.
+**0:22 · ANSWER**
+> Allah says: only a few.
 
-**AHMED:** By your scoreboard. Now look at Allah's. When Allah mentions the covenant He took from the prophets, He names five: Muhammad ﷺ, Nūḥ, Ibrāhīm, Mūsā and ʿĪsā. Nūḥ is on that list.
-`[GRAPHIC: the scoreboard flips from "RESULTS" to "DELIVERED ✓"]`
+GRAPHIC: a huge grid of grey dots. Only a handful turn red.
 
-**AHMED:** Allah never asked him for results. He asked him to deliver. Results belong to Allah. So stop asking "is it working?" Ask "did I deliver?" Send this to someone who thinks they've failed.
+**0:25 · ANSWER**
+> Nine and a half centuries, and a few people. By your scoreboard, that's a failure. Now look at Allah's. When Allah mentions the covenant He took from the prophets, He names five. Muhammad ﷺ, Nūḥ, Ibrāhīm, Mūsā and ʿĪsā. Nūḥ is on that list.
 
-**On-screen hook:** 950 YEARS. ALMOST NO RESULTS.
-**Title:** He Preached for 950 Years and Almost No One Listened
-**Sources:** Quran 29:14 (a thousand years minus fifty); 71:5–9 (night and day, public and private); 11:40 ("and none believed with him except a few"); 33:7 (the covenant, naming the five).
+GRAPHIC: a scoreboard labelled RESULTS flips over to read **DELIVERED ✓**.
+
+**0:42 · DOUBT beat**
+> So what was Allah measuring?
+
+**0:44 · FULL · ANSWER (close)**
+> Not results. Delivery. Results belong to Allah. So stop asking, is it working? Ask, did I deliver it?
+
+→ 1s silence → follow card
+
+**Sources:** Quran 29:14 (a thousand years minus fifty); 71:5–9 (night and day, public and private); 11:40 ("none believed with him except a few"); 33:7 (the covenant, naming the five).
 
 ---
 
 ## SCRIPT 03 — TIE YOUR CAMEL
-**Theme:** tawakkul and effort · **Loop count:** 5
+**Theme:** tawakkul and effort · **Cover text:** "TIE MY CAMEL OR TRUST ALLAH?"
 
-**Q:** If I trust Allah, why do I even need to try?
+**0:00 · FULL · DOUBT**
+> If I really trust Allah, why am I stressing over exams, job applications, all of it? Shouldn't I just trust Him?
 
-**AHMED:** A man asked the Prophet ﷺ almost that exact question.
+Caption: shouldn't I just **TRUST**? · SFX: pop
 
-**Q:** About what?
+**0:07 · FULL · ANSWER (pivot)**
+> A man asked the Prophet ﷺ almost exactly this. About his camel.
 
-**AHMED:** His camel. He said, "Do I tie her up and trust Allah, or leave her loose and trust Allah?"
-`[GRAPHIC: a camel outline with a loose rope; two buttons: TIE / LEAVE]`
+**0:11 · SPLIT**
+> He said, should I tie her up and trust Allah, or leave her loose and trust Allah?
 
-**Q:** And?
+GRAPHIC: a camel outline with a loose rope, and two buttons: TIE / LEAVE.
 
-**AHMED:** "Tie her, and trust."
-`[GRAPHIC: the TIE button presses; the rope knots to a post]`
+**0:17 · DOUBT beat**
+> And the answer?
 
-**Q:** So trusting Allah means doing the work?
+**0:18 · ANSWER**
+> Tie her, and trust.
 
-**AHMED:** Watch the order. Tie, then trust. Two jobs. One is yours and one isn't.
+GRAPHIC: the TIE button presses and the rope knots to a post. SFX: click.
 
-**Q:** But if I tied it, what am I trusting Him for?
+**0:20 · ANSWER**
+> Notice the order. Tie first. Then trust.
 
-**AHMED:** Ropes snap. Knots slip. Thieves carry knives. A rope never kept a single camel safe on its own. Allah did. The rope is how you showed up.
-`[GRAPHIC: the rope frays; the camel stays]`
+**0:23 · DOUBT beat**
+> But if you tied it, what are you trusting Allah for?
 
-**AHMED:** So tie your rope. Study, apply, make the call. Then sleep. Guarding the camel was never your job. Follow for more.
+**0:26 · ANSWER**
+> Ropes snap. Knots slip. Thieves carry knives. No rope ever kept a camel safe on its own. Allah did. The rope is just how you showed up.
 
-**On-screen hook:** "DO I TIE MY CAMEL OR TRUST ALLAH?"
-**Title:** "Tie Your Camel": What the Prophet ﷺ Actually Said
-**Source:** Jāmiʿ at-Tirmidhī 2517 (narrated by Anas ibn Mālik), graded ḥasan by al-Albānī. At-Tirmidhī himself called it gharīb, and Ibn Ḥibbān reports it through ʿAmr ibn Umayyah. Say "the Prophet ﷺ said". Don't call it "Ṣaḥīḥ al-Bukhārī".
+GRAPHIC: the rope frays and snaps. The camel stays.
+
+**0:37 · FULL · ANSWER (close)**
+> So tie your rope. Study, apply, make the call. Then sleep. Guarding the camel was never your job.
+
+→ 1s silence → follow card
+
+**Source:** Jāmiʿ at-Tirmidhī 2517 (Anas ibn Mālik). Al-Albānī graded it ḥasan; at-Tirmidhī called it gharīb. Ibn Ḥibbān reports it via ʿAmr ibn Umayyah. Don't call it Bukhārī.
 
 ---
 
 ## SCRIPT 04 — THE STRONGEST MAN IN THE ROOM
-**Theme:** anger · **Loop count:** 5
+**Theme:** anger · **Cover text:** THE PROPHET ﷺ REDEFINED "STRONG"
 
-**Q:** Who's the strongest person you know?
+**0:00 · FULL · DOUBT**
+> I'm not a bad person. I just have a temper. That's just how I am, right?
 
-**AHMED:** Before you answer — the Arabs had a word for strong. Aṣ-ṣuraʿah. The wrestler.
-`[GRAPHIC: two stick figures; one flips the other]`
+Caption: that's just how I **AM**? · SFX: pop
 
-**Q:** So the strongest is the wrestler.
+**0:05 · FULL · ANSWER (pivot)**
+> The Prophet ﷺ answered this by redefining one word. Strong.
 
-**AHMED:** That's what they thought. Then the Prophet ﷺ said: the strong one is not the one who throws people down.
+**0:09 · SPLIT**
+> The Arabs had a word, aṣ-ṣuraʿah. The wrestler. The man who throws everyone to the ground.
 
-**Q:** Then who is?
+GRAPHIC: two stick figures; one flips the other. SFX: thud.
 
-**AHMED:** The one who controls himself when he's angry.
-`[GRAPHIC: a single figure, still, with a red jagged shape in its chest that slowly shrinks]`
+**0:16 · ANSWER**
+> Then the Prophet ﷺ said, the strong one is not the one who throws people down.
 
-**Q:** That's it? Holding your temper?
+**0:21 · DOUBT beat**
+> So who is?
 
-**AHMED:** Think about what anger is. It's a fight where your opponent lives inside you. You can't walk away from him. There's no referee. And most people lose that fight every day, in front of the people they love most.
+**0:22 · ANSWER**
+> The one who controls himself when he's angry.
 
-**Q:** So the real match is—
+GRAPHIC: a single figure stands still, with a red jagged shape in its chest that slowly shrinks.
 
-**AHMED:** Wherever you are when someone pushes you. Traffic. The group chat. Your own kitchen. Win it quietly and nobody claps, but you're the strongest one in the room. Send this to the strongest person you know.
+**0:25 · DOUBT beat**
+> Why is that stronger than winning a fight?
 
-**On-screen hook:** THE PROPHET ﷺ REDEFINED "STRONG"
-**Title:** Who Is the Strongest Man? The Prophet's ﷺ Answer
-**Source:** Ṣaḥīḥ al-Bukhārī 6114; Ṣaḥīḥ Muslim 2609 (narrated by Abū Hurayrah): "laysa ash-shadīdu biṣ-ṣuraʿah…"
+**0:27 · ANSWER**
+> Because anger is a fight where your opponent lives inside you. You can't walk away. There's no referee. And most people lose that fight every day, in front of the people they love most.
+
+GRAPHIC: a ring outline with one figure in it; the jagged red shape is inside the same figure.
+
+**0:39 · FULL · ANSWER (close)**
+> Next time someone pushes you, in traffic, in the group chat, in your own kitchen, that's your match. Win it quietly. Nobody claps. But you're the strongest one in the room.
+
+→ 1s silence → follow card
+
+**Source:** Ṣaḥīḥ al-Bukhārī 6114; Ṣaḥīḥ Muslim 2609 (Abū Hurayrah): *laysa ash-shadīdu biṣ-ṣuraʿah…*
 
 ---
 
 ## SCRIPT 05 — THE DUʿĀʾ YOU THINK WAS IGNORED
-**Theme:** duʿāʾ · **Loop count:** 6
+**Theme:** duʿāʾ · **Cover text:** YOUR DUʿĀʾ WAS ANSWERED. YOU JUST DIDN'T SEE HOW.
 
-**Q:** I've made duʿāʾ for years. Nothing happened.
+**0:00 · FULL · DOUBT**
+> I've made the same duʿāʾ for years. Nothing. So is Allah even listening?
 
-**AHMED:** Are you sure nothing happened?
+Caption: is Allah even **LISTENING**? · SFX: pop
 
-**Q:** I'm sure. I didn't get it.
+**0:05 · FULL · ANSWER (pivot)**
+> Are you sure nothing happened? Listen to what the Prophet ﷺ said.
 
-**AHMED:** The Prophet ﷺ said every duʿāʾ, as long as there's no sin in it and no cutting of family ties, gets one of three answers.
-`[GRAPHIC: one envelope splits into three paths: 1, 2, 3]`
+**0:09 · SPLIT**
+> Every duʿāʾ, as long as there's no sin in it and no cutting of family ties, gets one of three answers.
 
-**Q:** Three?
+GRAPHIC: one envelope splits into three paths: 1, 2, 3.
 
-**AHMED:** One: Allah gives it to you quickly.
+**0:16 · ANSWER**
+> One. Allah gives it to you quickly. That's the one you were waiting for.
 
-**Q:** That's the one I wanted.
+GRAPHIC: path 1 lights up, then dims.
 
-**AHMED:** Two: He stores it for you in the Hereafter.
-`[GRAPHIC: path 2 leads to a locked box marked "AKHIRAH"]`
+**0:20 · ANSWER**
+> Two. He stores it for you in the Hereafter.
 
-**Q:** And three?
+GRAPHIC: path 2 leads to a locked box marked **AKHIRAH**.
 
-**AHMED:** He turns away a harm from you equal to what you asked for.
-`[GRAPHIC: path 3 — a falling block swerves away from a small figure]`
+**0:23 · DOUBT beat**
+> And three?
 
-**Q:** So I might've been protected and never known it?
+**0:24 · ANSWER**
+> He turns away a harm from you, equal to what you asked for.
 
-**AHMED:** That's the point. You'll never see the ones that missed you. And when the companions heard this, they said, "Then we'll make a lot of duʿāʾ." He said: Allah has even more.
+GRAPHIC: path 3. A falling block swerves away from a small dot. SFX: whoosh.
 
-**AHMED:** So no duʿāʾ goes unanswered. Make one now, before you scroll. Then follow.
+**0:28 · ANSWER**
+> So you might have been protected and never known it. That's the point. You never see what missed you. And when the companions heard this, they said, then we'll make a lot of duʿāʾ. He said, Allah has even more.
 
-**On-screen hook:** YOUR DUʿĀʾ WAS ANSWERED. YOU JUST DIDN'T SEE HOW.
-**Title:** Every Duʿāʾ Gets One of 3 Answers
-**Source:** Musnad Aḥmad 11133 (narrated by Abū Saʿīd al-Khudrī); also in al-Bukhārī's al-Adab al-Mufrad 710. Shuʿayb al-Arnaʾūṭ graded its chain jayyid, and al-Albānī graded it ṣaḥīḥ. It is **not** in Ṣaḥīḥ al-Bukhārī, so don't say it is.
+**0:41 · FULL · ANSWER (close)**
+> So that duʿāʾ you think was ignored? It was answered. You just didn't see which way.
+
+→ 1s silence → follow card
+
+**Source:** Musnad Aḥmad 11133 (Abū Saʿīd al-Khudrī); also al-Adab al-Mufrad 710. Al-Arnaʾūṭ graded it jayyid, and al-Albānī graded it ṣaḥīḥ. It is **not** in Ṣaḥīḥ al-Bukhārī. The closing line rests on the hadith's own condition (no sin, no cutting of ties), which is spoken at 0:09. Keep it there.
 
 ---
 
 ## SCRIPT 06 — THE MOTHER AMONG THE CAPTIVES
-**Theme:** Allah's mercy · **Loop count:** 5
+**Theme:** Allah's mercy · **Cover text:** HE POINTED AT ONE WOMAN AND EXPLAINED ALLAH'S MERCY
 
-**Q:** How merciful is Allah, really?
+**0:00 · FULL · DOUBT**
+> I've sinned so much. Sometimes I feel like Allah is just waiting to punish me.
 
-**AHMED:** The Prophet ﷺ answered that once without a lecture. He pointed at a woman.
+Caption: waiting to **PUNISH** me · SFX: pop
 
-**Q:** What woman?
+**0:05 · FULL · ANSWER (pivot)**
+> The Prophet ﷺ answered that once without a lecture. He pointed at a woman.
 
-**AHMED:** Captives had been brought in. Among them was a woman, searching. Every time she found a little child, she grabbed it, pulled it to her chest and fed it.
-`[GRAPHIC: an empty crowd of grey outlines; one red outline moves through it, searching]`
+**0:10 · SPLIT**
+> Captives had been brought in. Among them, a woman, searching. Every time she found a little child, she grabbed it, held it to her chest, and fed it.
 
-**Q:** Was it her child?
+GRAPHIC: a crowd of grey outlines. One red outline moves through it, searching. Each time it reaches a small outline, it pulls it close.
 
-**AHMED:** The hadith doesn't stop to tell us. What it tells us is what the Prophet ﷺ asked his companions: "Do you think this woman would throw her child into a fire?"
-`[GRAPHIC: a single flame, far away]`
+**0:20 · DOUBT beat**
+> Was it her child?
 
-**Q:** Never.
+**0:22 · ANSWER**
+> The hadith doesn't say. What it does tell us is what the Prophet ﷺ asked his companions. Would this woman throw her child into a fire?
 
-**AHMED:** That's what they said: not while she has any power to stop it. Then he said, "Allah is more merciful to His servants than this woman is to her child."
-`[GRAPHIC: the red outline grows, then is dwarfed by a vast soft light filling the canvas]`
+GRAPHIC: a single flame, far off to one side.
 
-**AHMED:** Picture that mother, searching. Allah's mercy is more than hers. So stop talking to Allah like He's looking for a reason to throw you away. Follow for more.
+**0:29 · ANSWER**
+> They said, no. Not while she has any power to stop it. Then he said, Allah is more merciful to His servants than this woman is to her child.
 
-**On-screen hook:** HE POINTED AT ONE WOMAN AND EXPLAINED ALLAH'S MERCY
-**Title:** "More Merciful Than a Mother": The Story Behind the Hadith
-**Source:** Ṣaḥīḥ al-Bukhārī 5999; Ṣaḥīḥ Muslim 2754 (narrated by ʿUmar ibn al-Khaṭṭāb). The text doesn't say whether she found her own child, so the script leaves that open on purpose. Don't add a reunion.
+GRAPHIC: the red outline glows, then a vast soft light fills the whole canvas and dwarfs it.
+
+**0:40 · FULL · ANSWER (close)**
+> Every child she found, she held. Allah's mercy is greater than that. So stop talking to Him like He's looking for a reason to let you go.
+
+→ 1s silence → follow card
+
+**Source:** Ṣaḥīḥ al-Bukhārī 5999; Ṣaḥīḥ Muslim 2754 (ʿUmar ibn al-Khaṭṭāb). The text doesn't say whether she found her own child, so the script leaves that open on purpose. Don't add a reunion.
 
 ---
 
 ## SCRIPT 07 — THE SHOE AND THE WELL
-**Theme:** small deeds, sincerity · **Loop count:** 5
+**Theme:** small deeds, sincerity · **Cover text:** SHE WAS FORGIVEN FOR ONE THING
 
-**Q:** Can one small deed actually change your ākhirah?
+**0:00 · FULL · DOUBT**
+> My good deeds are so small. A bit of sadaqah. A smile. Does any of it actually count?
 
-**AHMED:** The Prophet ﷺ described a woman from Banī Isrāʾīl. She lived in sin. She was a prostitute.
+Caption: does it actually **COUNT**? · SFX: pop
 
-**Q:** Okay…
+**0:06 · FULL · ANSWER (pivot)**
+> The Prophet ﷺ told us about a woman whose whole life was sin. And one small thing.
 
-**AHMED:** One day she sees a dog going round and round a well. It's about to die of thirst.
-`[GRAPHIC: a circular well; a small dog outline circling it, slowing]`
+**0:11 · SPLIT**
+> She was a prostitute, from Banī Isrāʾīl. One day she sees a dog going round and round a well. It's about to die of thirst.
 
-**Q:** And she can't reach the water.
+GRAPHIC: a circular well, with a small dog outline circling it and slowing down.
 
-**AHMED:** So she takes off her shoe, draws water up with it and lets the dog drink.
-`[GRAPHIC: a shoe lowered on a line, then brought back up, dripping]`
+**0:19 · DOUBT beat**
+> And she can't reach the water.
 
-**Q:** And?
+**0:21 · ANSWER**
+> So she takes off her shoe, draws water up with it, and lets the dog drink.
 
-**AHMED:** Allah forgave her. Because of that.
-`[GRAPHIC: the word "FORGIVEN" writes itself in red]`
+GRAPHIC: a shoe lowered on a line, then brought back up, dripping. SFX: drip.
 
-**Q:** For giving a dog water?
+**0:26 · ANSWER**
+> And Allah forgave her. Because of that.
 
-**AHMED:** Look at who was there. Nobody was watching her. The dog couldn't thank her. Whatever she did it for, it wasn't people.
+GRAPHIC: **FORGIVEN** writes itself in red.
 
-**AHMED:** You're waiting to do something big for Allah. She had a shoe and a well. So what's your shoe today? Write it in the comments.
+**0:29 · DOUBT beat**
+> For water? For a dog?
 
-**On-screen hook:** SHE WAS FORGIVEN FOR ONE THING
-**Title:** She Was Forgiven for Giving a Dog Water
-**Source:** Ṣaḥīḥ al-Bukhārī 3467; Ṣaḥīḥ Muslim 2245 (narrated by Abū Hurayrah). The "nobody was watching" line is your reflection, not part of the hadith. It's said in your own voice, and that's fine.
+**0:31 · ANSWER**
+> Think about who was there. Nobody was watching her. The dog couldn't thank her. Whatever she did it for, it wasn't people.
+
+**0:38 · FULL · ANSWER (close)**
+> You're waiting to do something big for Allah. She had a shoe, and a well. So what's your shoe today?
+
+→ 1s silence → follow card. Pin a comment: "What's your shoe today? 👇"
+
+**Source:** Ṣaḥīḥ al-Bukhārī 3467; Ṣaḥīḥ Muslim 2245 (Abū Hurayrah). The "nobody was watching" line is Ahmed's reflection, not hadith text, and it's said in his own voice.
 
 ---
 
 ## SCRIPT 08 — ONE HARDSHIP, TWO EASES
-**Theme:** hardship, hope · **Loop count:** 5
+**Theme:** hardship, hope · **Cover text:** ALLAH SAID IT TWICE. HERE'S WHY.
 
-**Q:** Is there really ease after hardship?
+**0:00 · FULL · DOUBT**
+> Everyone says after hardship comes ease. I've been in hardship for months. Where's the ease?
 
-**AHMED:** Read it in Arabic. It's better than that.
+Caption: where's the **EASE**? · SFX: pop
 
-**Q:** Better how?
+**0:06 · FULL · ANSWER (pivot)**
+> Read the verse in Arabic. It promises more than that.
 
-**AHMED:** Sūrat ash-Sharḥ. "Fa inna maʿal-ʿusri yusrā. Inna maʿal-ʿusri yusrā." Twice.
-`[GRAPHIC: verified-mushaf image of 94:5–6, the two lines stacked]`
+**0:09 · SPLIT**
+> Sūrat ash-Sharḥ. Fa inna maʿal-ʿusri yusrā. Inna maʿal-ʿusri yusrā. Twice.
 
-**Q:** So Allah repeated it for emphasis.
+GRAPHIC: a verified-mushaf image of 94:5–6, with the two lines stacked.
 
-**AHMED:** Look closer. Al-ʿusr, the hardship, has "al", the definite article. It's the same hardship both times. But yusr, ease, has no "al". Each time it's a new ease.
-`[GRAPHIC: "AL-ʿUSR" highlighted in both lines, joined by one bracket; "YUSR" highlighted separately — 1 vs 2]`
+**0:16 · DOUBT beat**
+> Why twice?
 
-**Q:** So…
+**0:17 · ANSWER**
+> Look at the words. Al-ʿusr, the hardship, has "al," the definite article. Same hardship, both times. But yusr, ease, has no "al." So each time, it's a new ease.
 
-**AHMED:** One hardship. Two eases. And look at the word "maʿa". It means "with", not "after". The ease comes with the hardship.
+GRAPHIC: **AL-ʿUSR** is highlighted in both lines and joined by one bracket. **YUSR** is highlighted separately in red, twice.
 
-**AHMED:** ʿUmar ibn al-Khaṭṭāb wrote this to Abū ʿUbaydah when an army was gathering against him: one hardship will never overpower two eases.
-`[GRAPHIC: scale — one black weight vs two red weights; the red side wins]`
+**0:28 · ANSWER**
+> One hardship. Two eases. And the word isn't "after." It's maʿa. With. The ease comes with the hardship.
 
-**AHMED:** So whatever you're carrying right now, it's outnumbered two to one. Save this for the day you need it.
+**0:35 · ANSWER**
+> ʿUmar ibn al-Khaṭṭāb wrote this to Abū ʿUbaydah, when an army was gathering against him. One hardship will never overpower two eases.
 
-**On-screen hook:** ALLAH SAID IT TWICE. HERE'S WHY.
-**Title:** "With Hardship Comes Ease": The Arabic Detail Most People Miss
-**Sources:** Quran 94:5–6. The definite/indefinite reading appears in the classical tafāsīr; see Tafsīr Ibn Kathīr and Maʿārif al-Qurʾān on 94:5–6. ʿUmar's letter is in Muwaṭṭaʾ Mālik, Book of Jihād (21:6), through Zayd ibn Aslam. That chain is broken (Zayd didn't meet ʿUmar), so keep it framed as "ʿUmar wrote", not "the Prophet ﷺ said".
+GRAPHIC: a scale with one black weight against two red weights. The red side wins.
+
+**0:43 · FULL · ANSWER (close)**
+> So whatever you're carrying right now, it's outnumbered. Two to one.
+
+→ 1s silence → follow card
+
+**Sources:** Quran 94:5–6. The definite/indefinite reading is in the classical tafāsīr (see Ibn Kathīr and Maʿārif al-Qurʾān on 94:5–6). ʿUmar's letter is in Muwaṭṭaʾ Mālik, Book of Jihād (21:6), via Zayd ibn Aslam. That chain is broken, so keep it as "ʿUmar wrote", never as words of the Prophet ﷺ.
 
 ---
 
 ## SCRIPT 09 — THE WORDS FROM INSIDE THE WHALE
-**Theme:** returning after a mistake · **Loop count:** 5
+**Theme:** returning after a mistake · **Cover text:** HE SAID ONE SENTENCE FROM INSIDE A WHALE
 
-**Q:** What do you say when you've messed up so badly you can't look up?
+**0:00 · FULL · DOUBT**
+> What do you say to Allah when you've messed up so badly you can't even face Him?
 
-**AHMED:** You say what a prophet said from inside a whale.
+Caption: can't even **FACE** Him · SFX: pop
 
-**Q:** Inside the whale?
-`[GRAPHIC: deep black water; a vast curved outline; no figure inside]`
+**0:05 · FULL · ANSWER (pivot)**
+> You say what a prophet said from inside a whale.
 
-**AHMED:** Yūnus, ʿalayhis-salām. The Quran says he called out "in the darknesses". The early commentators said three: the night, the sea, and the belly of the whale.
-`[GRAPHIC: three black layers stack, one per word]`
+**0:08 · SPLIT**
+> Yūnus, ʿalayhis-salām. The Quran says he called out in the darknesses. The early commentators said three. The night, the sea, and the belly of the whale.
 
-**Q:** What did he say?
+GRAPHIC: three black layers stack, one on each word. No figure inside.
 
-**AHMED:** "Lā ilāha illā anta, subḥānaka, innī kuntu minaẓ-ẓālimīn." There is no god but You. Glory be to You. I was among the wrongdoers.
-`[GRAPHIC: verified-mushaf image of 21:87, the duʿāʾ portion]`
+**0:18 · DOUBT beat**
+> And what did he say?
 
-**Q:** He didn't even ask to get out?
+**0:19 · ANSWER**
+> Lā ilāha illā anta, subḥānaka, innī kuntu minaẓ-ẓālimīn. There is no god but You. Glory be to You. I was among the wrongdoers.
 
-**AHMED:** He didn't ask for anything. He glorified Allah and admitted his wrong. And Allah says: "So We answered him and saved him from the distress. And thus do We save the believers."
+GRAPHIC: a verified-mushaf image of 21:87 (the duʿāʾ portion) rises out of the dark.
 
-**Q:** "The believers." That's us?
+**0:29 · ANSWER**
+> He didn't ask to get out. And Allah says, so We answered him, and saved him from the distress. And thus do We save the believers.
 
-**AHMED:** The Prophet ﷺ said no Muslim calls on Allah with these words for anything except that Allah answers him.
+GRAPHIC: the three dark layers peel away one at a time; light enters.
 
-**AHMED:** Save this, and say them tonight.
+**0:38 · DOUBT beat**
+> The believers?
 
-**On-screen hook:** HE SAID ONE SENTENCE FROM INSIDE A WHALE
-**Title:** The Duʿāʾ Yūnus Made Inside the Whale
-**Sources:** Quran 21:87–88; 37:139–144. "Three darknesses" is reported from Ibn Masʿūd, Ibn ʿAbbās and others in Tafsīr Ibn Kathīr on 21:87; the script says "the early commentators said", so keep that framing. The hadith is Jāmiʿ at-Tirmidhī 3505 (narrated by Saʿd ibn Abī Waqqāṣ), graded ṣaḥīḥ by al-Albānī and Darussalam.
+**0:39 · ANSWER**
+> That includes you. The Prophet ﷺ said no Muslim calls on Allah with these words for anything, except that Allah answers him.
+
+**0:46 · FULL · ANSWER (close)**
+> So tonight, wherever your whale is, say them.
+
+→ 1s silence → follow card
+
+**Sources:** Quran 21:87–88; 37:139–144. "Three darknesses" is reported from Ibn Masʿūd, Ibn ʿAbbās and others in Tafsīr Ibn Kathīr on 21:87, hence "the early commentators said". The hadith is Jāmiʿ at-Tirmidhī 3505 (Saʿd ibn Abī Waqqāṣ), graded ṣaḥīḥ by al-Albānī and Darussalam.
 
 ---
 
 ## SCRIPT 10 — HE COMES RUNNING
-**Theme:** coming back to Allah · **Loop count:** 5
+**Theme:** coming back to Allah · **Cover text:** "IF HE COMES WALKING, I COME RUNNING"
 
-**Q:** I've been away from Allah for years. Is it too late to come back?
+**0:00 · FULL · DOUBT**
+> I've been away from Allah for years. Is it too late to come back?
 
-**AHMED:** How fast do you think He'll come to you?
+Caption: is it too **LATE**? · SFX: pop
 
-**Q:** Slowly? I'd have to earn it back.
+**0:04 · FULL · ANSWER (pivot)**
+> Let me ask you a different question. How fast do you think He'll come to you?
 
-**AHMED:** Here's what Allah says, in a hadith qudsī. "If My servant comes a hand span closer to Me, I come an arm's length closer to him."
-`[GRAPHIC: two dots far apart; the left dot moves a tiny step; the right dot moves a longer one]`
+**0:09 · SPLIT**
+> Allah says, in a hadith qudsī: if My servant comes a hand span closer to Me, I come an arm's length closer to him.
 
-**Q:** Okay…
+GRAPHIC: two dots far apart. The left dot moves a tiny step; the right dot moves a longer one.
 
-**AHMED:** "If he comes an arm's length closer, I come the length of two outstretched arms."
-`[GRAPHIC: again — small step, bigger step]`
+**0:16 · ANSWER**
+> If he comes an arm's length, I come the length of two outstretched arms.
 
-**Q:** So Allah always comes further.
+GRAPHIC: again, a small step and a bigger step.
 
-**AHMED:** Then the last line. "If he comes to Me walking, I come to him running."
-`[GRAPHIC: left dot walks; the right dot closes the remaining distance in one fast sweep]`
+**0:20 · DOUBT beat**
+> And then?
 
-**Q:** Running?
+**0:21 · ANSWER**
+> If he comes to Me walking, I come to him running.
 
-**AHMED:** And you know how the hadith begins? "I am as My servant thinks of Me." So what do you think of Him?
+GRAPHIC: the left dot walks; the right dot closes the remaining distance in one fast sweep. SFX: whoosh.
 
-**AHMED:** Take one hand span today. Two rakʿahs. One page of Quran. Then keep walking. Follow for more.
+**0:25 · ANSWER**
+> You're worried about the distance. Look at who's covering most of it. And this hadith begins with, I am as My servant thinks of Me.
 
-**On-screen hook:** "IF HE COMES WALKING, I COME RUNNING"
-**Title:** Is It Too Late to Come Back to Allah?
-**Source:** Ṣaḥīḥ al-Bukhārī 7405; Ṣaḥīḥ Muslim 2675 (narrated by Abū Hurayrah). "Running" translates *harwalah*, which means to hasten. Don't add any explanation of *how*; the script deliberately sticks to the hadith's own words. Every school agrees on its meaning: Allah's response to His servant is greater than the servant's approach.
+**0:33 · FULL · ANSWER (close)**
+> So what do you think of Him? Take one hand span today. Two rakʿahs. One page. Then keep walking.
+
+→ 1s silence → follow card
+
+**Source:** Ṣaḥīḥ al-Bukhārī 7405; Ṣaḥīḥ Muslim 2675 (Abū Hurayrah). "Running" translates *harwalah* (to hasten). Don't explain the *how*. The meaning everyone agrees on is that Allah's response is greater than the servant's approach. Ousama's own Reel also quotes "I am as My servant thinks of Me", so keep Ahmed's closing line his own (as written) and don't echo Ousama's.
 
 ---
 
@@ -386,18 +501,19 @@ Script 09 is the tightest. If you pause for the Arabic, the outro has to move fa
 | 05 | Three outcomes of duʿāʾ | Aḥmad 11133; Adab al-Mufrad 710 | Jayyid / ṣaḥīḥ; not in Ṣaḥīḥ al-Bukhārī |
 | 06 | Mother among the captives | Bukhārī 5999, Muslim 2754 | Ṣaḥīḥ (both) |
 | 07 | Prostitute, dog, shoe, forgiven | Bukhārī 3467, Muslim 2245 | Ṣaḥīḥ (both) |
-| 08 | One hardship, two eases; ʿUmar's letter | Q 94:5–6; Muwaṭṭaʾ 21:6 | Grammar point: classical tafsīr. Letter: mursal chain, attributed to ʿUmar only |
+| 08 | One hardship, two eases; ʿUmar's letter | Q 94:5–6; Muwaṭṭaʾ 21:6 | Grammar: classical tafsīr. Letter: mursal, attributed to ʿUmar only |
 | 09 | Yūnus's duʿāʾ; "no Muslim calls with it…" | Q 21:87–88; Tirmidhī 3505 | Ṣaḥīḥ (al-Albānī, Darussalam) |
 | 10 | Hand span / arm / walking-running | Bukhārī 7405, Muslim 2675 | Ṣaḥīḥ (both) |
 
-**Hadith numbers** follow the sunnah.com / Darussalam numbering. Other printings can differ by a few numbers, so before you put a number on screen, check it on sunnah.com.
+**Hadith numbers** follow sunnah.com / Darussalam numbering. Other printings can differ, so check each number on sunnah.com before putting it on screen.
 
-**What the pack deliberately avoids:**
-- No fatwas. The scripts explain; they don't rule.
-- No invented dialogue for the Prophet ﷺ or the companions. Every quoted line is a translation of the narration.
-- No weak (ḍaʿīf) hadith presented as authentic.
-- No depictions of prophets or companions.
-- No claims about Brother Ahmed's own life. Wherever a script says "you", it means the viewer.
+**What the pack avoids:**
+- No fatwas.
+- No invented words for the Prophet ﷺ or the Companions.
+- No ḍaʿīf hadith presented as authentic.
+- No depictions of prophets or Companions.
+- No claims about Ahmed's own life.
+- No lines lifted from Ousama: his structure, not his sentences.
 
 ---
 
@@ -405,18 +521,18 @@ Script 09 is the tightest. If you pause for the Arabic, the outro has to move fa
 
 | Order | Script | Why here |
 |---|---|---|
-| 1 | 01 — Killed 100 | Strongest story loop. Lead with it. |
-| 2 | 05 — Duʿāʾ ignored | Highest-relatability question |
+| 1 | 01 — Killed 100 | Strongest loop chain. Lead with it. |
+| 2 | 05 — Duʿāʾ ignored | Most relatable doubt |
 | 3 | 06 — Mother among captives | Emotional peak |
-| 4 | 03 — Tie your camel | Well-known phrase, so people search it |
-| 5 | 09 — Inside the whale | Save-worthy (people bookmark duʿāʾ) |
+| 4 | 03 — Tie your camel | Searchable phrase |
+| 5 | 09 — Inside the whale | Save-worthy |
 | 6 | 08 — Two eases | Arabic "aha" moment |
-| 7 | 04 — Strongest man | Very shareable |
-| 8 | 07 — Shoe and the well | Comment-bait CTA ("what's your shoe?") |
+| 7 | 04 — Strongest man | Shareable |
+| 8 | 07 — Shoe and the well | Comment driver |
 | 9 | 02 — 950 years | For the daʿwah crowd |
 | 10 | 10 — He comes running | Closes the pack on hope |
 
 **Per platform:**
-- **TikTok:** put the on-screen hook as text in the first frame. Caption = the title plus 3–5 hashtags (#islam #muslim #deen #hadith #islamicreminder).
-- **Reels:** same edit. Use the hook as the cover text, and write the first line of the caption as a question.
-- **YouTube Shorts:** use the Title line, and put the source line in the description. That's your defence in the comments.
+- **TikTok:** cover text on the first frame. Caption = the title question plus 3–5 hashtags (#islam #muslim #deen #hadith #islamicreminder).
+- **Reels:** the same edit. Cover text as the cover, and the first line of the caption is the doubt line.
+- **YouTube Shorts:** put the source line in the description. That's your answer when someone challenges you in the comments.
