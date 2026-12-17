@@ -807,7 +807,7 @@ ARABIC ON SCREEN — Quran 2:186:
 
 ### A. Accuracy: what was checked
 - **Quran:** all 21 āyāt cited were checked against the Uthmani text and Saheeh International. Every reference is correct, and every English line in the scripts matches its verse in meaning. (71:6–7 is cited within a range and was not checked separately.) The English is a meaning-translation adapted from Saheeh International; say so in descriptions ("translation adapted from Saheeh International").
-- **Hadith:** all 24 hadith and athar references from Bukhārī, Muslim, Tirmidhī, Ibn Mājah and the Muwaṭṭaʾ were checked against their Arabic and English text. Musnad Aḥmad 11133 was checked against one site only (see C1). Every spoken detail was matched to the narration text.
+- **Hadith:** all 27 hadith and athar references from Bukhārī, Muslim, Tirmidhī, Ibn Mājah and the Muwaṭṭaʾ were checked against their Arabic and English text. Musnad Aḥmad 11133 was checked against one site only (see C1). Every spoken detail was matched to the narration text.
 - **Runtimes:** spoken copy is unchanged except one word in script 10 (word count identical). All ten are still 55–60s.
 
 ### B. Corrections made in this version
