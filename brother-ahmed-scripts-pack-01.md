@@ -1,5 +1,5 @@
 # BROTHER AHMED ABDULLAH — SCRIPTS PACK 01 (v4, spoken Arabic)
-10 Shorts · TikTok / Instagram Reels / YouTube Shorts · 9:16 · each under 60s
+10 Shorts · TikTok / Instagram Reels / YouTube Shorts · 9:16 · 01–04 under 60s, 05–10 about 67–70s (spoken follow-and-like ask at the end)
 
 **Delivery** follows Ousama Alshurafa's own Reel (@ousama.alshurafa2, the "why would Allah create Jahannam?" video). He shoots solo and selfie-style. He voices the viewer's doubt himself, gives a curiosity pivot and the reframe, then a picture or story, then the text. He closes on one line, with no spoken CTA.
 
@@ -27,6 +27,7 @@ Ahmed's own mid-story questions also use the DOUBT look, for one beat. Examples:
 2. **Story or loop section, SPLIT.** Ahmed goes into a rounded card in the top half. The bottom half is an off-white canvas with thin black line animation and one red accent, as in the SEO brothers' video. Each graphic lands on the word it illustrates.
 3. **Last line, back to FULL SCREEN.** The card expands and the animation clears. Ahmed delivers the closing line straight to camera. Keep the silence after it for 1s.
 4. **Last 1.5s, silent follow card.** The card pops in at the bottom ("Brother Ahmed Abdullah · Follow → Following") with a soft click. Ahmed never says "follow"; Ousama's ending stays intimate, and the card does the asking.
+5. **Scripts 05–10 add a spoken ask.** After the 1s silence, Ahmed asks for a follow or subscribe and a like, then says *JazākAllāhu khayr*. The follow card pops in on the word "follow". Scripts 01–04 keep the silent ending, so you can compare the two endings in your analytics.
 
 ### Shooting
 - Selfie or phone on a stand at eye level, with a plain curtain or wall behind, as Ousama does. Use window light or one soft lamp.
@@ -47,16 +48,16 @@ A soft, vocals-only nasheed hum under the voice, like the bed in Ousama's Reel. 
 - **Hadith Arabic** is said in a normal speaking voice, not chanted, so it never sounds like Quran.
 - **Before filming,** have a qualified teacher listen to the take once. One wrong vowel in an āyah changes its meaning, and these are the lines the comments will check.
 - **Captions:** auto-captions will garble the Arabic. Type the caption for each Arabic phrase by hand from its 🗣 transliteration, then the English as normal. Don't put the Arabic script on screen.
-- **Pace:** the runtimes below count every Arabic word at the English pace. Recited Quran runs slower, so if a take runs over 60s, cut a reflection line, never an Arabic citation.
+- **Pace:** the runtimes below count every Arabic word at the English pace. Recited Quran runs slower, so if a take runs long, cut a reflection line, never an Arabic citation or the closing ask.
 
 ### Sources on screen (every script)
 - **SOURCE TAG:** every time Ahmed quotes a verse or a hadith, show a small rounded chip in the top-right corner of the bottom canvas for at least 2s, e.g. `📖 Ṣaḥīḥ al-Bukhārī 3470`. In FULL-screen shots it sits top-right of the frame. This is the single biggest trust signal in this niche, and the comments will check it.
 - **VERSE CARD:** each script has one supporting āyah. It appears silently under the closing line as one line of English and the reference (no Arabic on screen; in scripts 01, 02, 04, 05, 06 and 07 Ahmed recites this āyah, so the card simply repeats its meaning). Hold it through the 1s silence, then the follow card replaces it.
 - **EVIDENCE block:** each script ends with its full evidence (Quran + hadith, with grades). Paste it into the YouTube description and the pinned comment on TikTok and Instagram.
 
-**Measured runtimes** (150 wpm, including 1s silence and the 1.5s follow card):
-01 — 59.3s · 02 — 58.1s · 03 — 57.3s · 04 — 57.3s · 05 — 56.9s · 06 — 57.3s · 07 — 57.3s · 08 — 57.7s · 09 — 58.5s · 10 — 59.3s.
-All ten sit at 56–60s with the spoken Arabic counted at 150 wpm. Recite the Quran unhurried; if YouTube runs over, trim English, and keep the full take for TikTok and Reels, where 60s isn't a wall.
+**Measured runtimes** (150 wpm; 01–04 include the 1s silence and the 1.5s silent follow card; 05–10 include the 1s silence and the spoken ask, with the card shown under it):
+01 — 59.3s · 02 — 58.1s · 03 — 57.3s · 04 — 57.3s · 05 — 67.0s · 06 — 67.4s · 07 — 67.4s · 08 — 67.8s · 09 — 68.6s · 10 — 69.4s.
+Spoken Arabic is counted at 150 wpm. Scripts 05–10 run past 60s because of the ask. That's fine on all three platforms: YouTube Shorts and Instagram Reels both allow up to 3 minutes, and TikTok more. Keep the ask in, and recite the Quran unhurried.
 
 ---
 
@@ -328,7 +329,15 @@ GRAPHIC: path 3. A falling block swerves away from a small dot. SFX: whoosh.
 
 VERSE CARD (silent, under the closing line): Quran 40:60 — *"Call upon Me; I will respond to you."*
 
-→ 1s silence → follow card
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
 
 **EVIDENCE**
 - **Hadith (spoken):** the three outcomes of duʿāʾ. Musnad Aḥmad 11133, narrated by Abū Saʿīd al-Khudrī; also al-Adab al-Mufrad 710. Al-Arnaʾūṭ graded it jayyid, and al-Albānī graded it ṣaḥīḥ. It is **not** in Ṣaḥīḥ al-Bukhārī; don't tag it as Bukhārī. The closing line rests on the hadith's own condition (no sin, no cutting of ties), which is spoken at 0:18. Keep it there.
@@ -374,7 +383,15 @@ GRAPHIC: the red outline glows, then a vast soft light fills the whole canvas an
 
 VERSE CARD (silent, under the closing line): Quran 7:156 — *"My mercy encompasses all things."*
 
-→ 1s silence → follow card
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
 
 **EVIDENCE**
 - **Hadith (the story):** Ṣaḥīḥ al-Bukhārī 5999; Ṣaḥīḥ Muslim 2754, narrated by ʿUmar ibn al-Khaṭṭāb. Graded ṣaḥīḥ (agreed upon). The text doesn't say whether she found her own child, so the script leaves that open on purpose. Don't add a reunion.
@@ -424,7 +441,17 @@ GRAPHIC: **FORGIVEN** writes itself in red.
 
 VERSE CARD (silent, under the closing line): Quran 99:7 — *"Whoever does an atom's weight of good will see it."*
 
-→ 1s silence → follow card. Pin a comment: "What's your shoe today? 👇"
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
+
+Pin a comment: "What's your shoe today? 👇"
 
 **EVIDENCE**
 - **Hadith (the story):** Ṣaḥīḥ al-Bukhārī 3467; Ṣaḥīḥ Muslim 2245, narrated by Abū Hurayrah. Graded ṣaḥīḥ (agreed upon). The "nobody was watching" line is Ahmed's reflection, not hadith text, and it's said in his own voice.
@@ -473,7 +500,15 @@ GRAPHIC: a scale with one black weight against two red weights. The red side win
 
 VERSE CARD (silent, under the closing line): Quran 65:7 — *"Allah will bring about, after hardship, ease."*
 
-→ 1s silence → follow card
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
 
 **EVIDENCE**
 - **Quran (spoken):** 94:5–6. The definite/indefinite reading is in the classical tafāsīr (Ibn Kathīr; Maʿārif al-Qurʾān on 94:5–6).
@@ -528,7 +563,15 @@ GRAPHIC: the three dark layers peel away one at a time; light enters.
 
 VERSE CARD (silent, under the closing line): Quran 37:143–144 — *"Had he not been of those who glorify Allah, he would have remained in its belly until the Day they are resurrected."*
 
-→ 1s silence → follow card
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
 
 **EVIDENCE**
 - **Quran (spoken):** 21:87–88, the duʿāʾ and *"So We answered him and saved him from the distress. And thus do We save the believers."*
@@ -574,7 +617,15 @@ GRAPHIC: the left dot walks; the right dot closes the remaining distance in one 
 
 VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I respond to the call of the caller when he calls upon Me."*
 
-→ 1s silence → follow card
+→ 1s silence →
+
+**CTA · FULL · ANSWER**
+> Please make sure to give us a follow or a subscription, and a like, as it will help this video reach and benefit more and more people. JazākAllāhu khayr.
+🗣 *jazāk-allāhu khayr*
+
+Say it warmly, straight down the lens, with a small smile. The follow card pops in on "follow" and stays up to the end. Keep the nasheed bed under it, and no SFX.
+
+→ cut on the last syllable of "khayr", with the follow card still up
 
 **EVIDENCE**
 - **Hadith qudsī (spoken):** Ṣaḥīḥ al-Bukhārī 7405; Ṣaḥīḥ Muslim 2675, narrated by Abū Hurayrah. Graded ṣaḥīḥ (agreed upon). "Forearm's length" is *dhirāʿ* (a cubit), and "two outstretched arms" is *bāʿ*. "Running" translates *harwalah* (to hasten). Don't explain the *how*. The meaning everyone agrees on is that Allah's response is greater than the servant's approach.
@@ -687,6 +738,7 @@ VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I resp
 - ✅ Every invented line is Ahmed's own reflection and labelled as such (e.g. script 07, "nobody was watching").
 - ✅ Attributes of Allah (*harwalah*, "His hand" in Muslim 2759) are quoted, not explained. No *takyīf* (describing how), no *tashbīh* (likening Him to creation).
 - ✅ Music: vocals-only nasheed or none.
+- ✅ The closing ask (05–10) is kept apart from the content. It comes after the 1s silence, never in the middle of a verse or hadith, and *JazākAllāhu khayr* thanks the viewer without promising any reward for a follow.
 - ✅ Quran is recited only in the ANSWER voice, with the nasheed bed ducked out and no SFX on it. Hadith Arabic is spoken, not chanted, so it can't be mistaken for Quran.
 - ⚠️ **Recitation check.** The Arabic text is verified, but the pronunciation in the take isn't. Have a qualified teacher hear each recorded take before posting, especially the Quran lines in scripts 02, 08 and 09.
 - ⚠️ Script 07 says "prostitute" (the hadith's *baghiyy*). It is accurate and stays in the spoken line, but keep the word out of on-screen captions and hashtags (see E).
@@ -699,5 +751,6 @@ VERSE CARD (silent, under the closing line): Quran 2:186 — *"I am near. I resp
 - **Mushaf images.** Use a source whose licence allows reuse (for example, Quran.com/Tanzil text set in a font you're licensed to use). Don't screenshot a commercial app.
 - **AI disclosure.** Nothing here needs it if Ahmed films himself. If a synthetic voice or AI-generated footage is ever used, turn on YouTube's "altered or synthetic content" label and TikTok's AI-generated label.
 - **No medical or financial claims.** Script 05's "it was answered" and script 08's "outnumbered" are framed as religious teaching with the source on screen, which is fine.
+- **Follow-and-like ask (05–10).** A plain request at the end is allowed on all three platforms. Don't make it engagement bait ("like if you love the Prophet ﷺ", "follow or you'll regret it"). Instagram and TikTok can limit reach for that, and it doesn't fit the channel.
 - **Kids.** Not "made for kids". Mark every upload "No, it's not made for kids" on YouTube (themes: killing, captives, sin).
 
