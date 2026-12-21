@@ -1,5 +1,97 @@
 # "What is Sabr?" — Rewrite with Open Loops (Ousama Alshurafa format)
 
+# ⭐ VERSION 2: STRONGER HOOK AND TIGHTER LOOPS (use this one)
+
+**Same format:** you alone, one continuous selfie take, white wall, no cuts or music, Arabic subtitles, no call to action.
+**Length:** about 245 spoken words, roughly **1:30–1:35**.
+
+## What changed and why
+| Problem in v1 | Fix in v2 |
+|---|---|
+| "Sabr has nothing to do with the storm passing" is clever, but abstract. It doesn't feel urgent and nothing is at stake for the viewer. | **The hook accuses the viewer**: "You've probably already failed the hardest test of sabr. And you didn't even notice." It's personal and a little uncomfortable, so the viewer has to find out *which test*. |
+| The story only started at 0:38. | **The story is teased at 0:08**: "A grieving woman told the Prophet ﷺ to go away…" That's the strongest "wait, what?" in the whole video, and now it comes in the first 10 seconds. |
+| The "five seconds" idea came late. | **"It was about five seconds long"** comes at 0:04, so the viewer is waiting for it to be explained the whole way through. |
+| Three hook loops were open, but none of them was about the viewer's own life. | Three loops open in 15 seconds: **Which test did I fail? → Which five seconds? → Why did she say that, and what did he reply?** |
+| The ending was reflective but soft. | The ending **comes back to the viewer**: "You didn't fail forever. There'll be another first strike. Now you know where to stand." Then the Qiblah line. |
+
+## Loop map (v2)
+| Loop | Opens | Viewer's question | Closes |
+|---|---|---|---|
+| A | 0:00 | "What test did I fail without noticing?" | 1:22 |
+| B | 0:04 | "Which five seconds?" | 0:58 |
+| C | 0:08 | "She told the Prophet ﷺ to go away? What did he say?" | 0:55 |
+| D | 0:15 | "If not sitting quietly, then what is sabr?" | 0:19 |
+| E | 0:27 | "What's the third place?" | 0:36 → kept open by the story, fully closed 0:58 |
+| F | 0:44 | "Who was the man? What happens when she finds out?" | 0:48–0:55 |
+| G | 1:08 | "And what do you get for that?" | 1:10–1:20 |
+
+At the point where viewers usually scroll away (0:20–0:50), **A, B, C and E are all open at once.**
+
+## The script (v2)
+
+| ~Time | # | Spoken line | Delivery | Loop |
+|---|---|---|---|---|
+| 0:00 | 1 | **"You've probably already failed the hardest test of sabr… and you didn't even notice."** | No greeting. Start mid-thought, eyes locked on the lens. Pause on the ellipsis. Say the last part quietly, almost apologetically. | **Opens A** |
+| 0:04 | 2 | "It wasn't months of hardship. It was about five seconds long." | Hold up one hand with five fingers spread on "five seconds". | **Opens B** |
+| 0:08 | 3 | "A grieving woman once told the Prophet ﷺ to go away from her… and his reply is the clearest definition of sabr I know." | Lean in. Slow down on "go away from her". Let the shock land. | **Opens C** |
+| 0:15 | 4 | "But first. Most people think sabr means sitting quietly while life hurts you. It doesn't." | Hold up a hand ("wait"). "It doesn't" is flat and certain. | **Opens D** |
+| 0:19 | 5 | "Sabr is standing in what you cannot change, and refusing to let it change who you are with Allah Subhanahu Wa Ta'ala." | Palm moves down on "standing". Slow from "refusing". | **Closes D** |
+| 0:27 | 6 | "And sabr lives in three places. Obedience: doing what Allah asked, even when it's heavy. Away from sin: walking away from what you want, because He wants better for you. And the third…" | Brisk, counting on your fingers. Freeze on the third finger. | **Opens E** |
+| 0:36 | 7 | "…is exactly where that woman was standing." | Lower the hand. Quieter, storyteller voice from here. | **Ties E to C** |
+| 0:39 | 8 | "She was weeping at a grave. The Prophet ﷺ passed by and said: 'Fear Allah, and be patient.'" | Gentle on his words. | C building |
+| 0:44 | 9 | "She didn't recognise him. She said: 'Go away from me. You haven't been struck with what I've been struck with.'" | Say her words with grief, not anger. | **Opens F** |
+| 0:48 | 10 | "Then someone told her… that was the Messenger of Allah ﷺ." | Long pause. Almost a whisper. | F building |
+| 0:52 | 11 | "She went to his door. No guards. No gatekeepers. She said: 'I didn't recognise you.'" | Even pace, quiet. | **Closes F** |
+| 0:55 | 12 | "And he said: **'Patience is only at the first strike.'**" | The slowest line in the video. Pause before it, then say it word by word. Hold the look for one second. | **Closes C** |
+| 0:58 | 13 | "There it is. The five seconds. Not a week later, because everyone adjusts eventually. The first moment. The phone call. The door slamming. The diagnosis. What comes out of you *before* you can edit yourself. That is your sabr." | A nod on "There it is". Then short, staccato images with a small hand chop on each. | **Closes B, E** |
+| 1:04 | 14 | "And sabr doesn't mean you don't cry. It means the test hurts, without taking Allah out of the center." | Hand on chest. Warm and slow. | |
+| 1:08 | 15 | "And the one who does that? A'udhu billahi min ash-shaytan ir-rajim. *'Inna Allaha ma'a as-sabireen.'* Allah is not watching you from far away. He is **with** you. *'Innama yuwaffa as-sabiroona ajrahum bighayri hisab'*: reward without measure." | "And the one who does that?" is a real question with a pause. Recite slowly with reverence. Lean on "**with**". Open your hands on "without measure". | **Opens & closes G** |
+| 1:20 | 16 | "So if you failed that test before, you didn't fail forever. There will be another first strike. Now you know where to stand." | Direct, to one person. A small reassuring smile. | **Closes A** |
+| 1:27 | 17 | "Because sabr isn't waiting for the storm to pass. It's refusing to let the storm move your Qiblah." | Stay completely still until "Qiblah". One small, steady point forward. Hold the look for 2 seconds of silence before the take ends. | **Final line** |
+
+## Arabic subtitles (v2)
+| # | الترجمة |
+|---|---|
+| 1 | غالبًا رسبت في أصعب اختبار للصبر… وأنت لم تنتبه حتى. |
+| 2 | لم يكن شهورًا من البلاء. كان نحو خمس ثوانٍ فقط. |
+| 3 | امرأة مكلومة قالت للنبي ﷺ: ابتعد عني… وردُّه هو أوضح تعريف للصبر أعرفه. |
+| 4 | لكن أولًا: يظن أكثر الناس أن الصبر أن تجلس صامتًا والحياة تؤلمك. ليس كذلك. |
+| 5 | الصبر أن تقف وسط ما لا تستطيع تغييره، وترفض أن يغيّر ما بينك وبين الله سبحانه وتعالى. |
+| 6 | وللصبر ثلاثة مواضع: الصبر على الطاعة ولو ثقلت، والصبر عن المعصية لأن الله يريد لك الأفضل، والثالث… |
+| 7 | …هو تمامًا حيث كانت تلك المرأة واقفة. |
+| 8 | كانت تبكي عند قبر، فمرّ بها النبي ﷺ فقال: «اتَّقِي اللَّهَ وَاصْبِرِي». |
+| 9 | لم تعرفه، فقالت: «إِلَيْكَ عَنِّي، فَإِنَّكَ لَمْ تُصَبْ بِمُصِيبَتِي». |
+| 10 | ثم قيل لها… إنه رسول الله ﷺ. |
+| 11 | فأتت بابه، فلم تجد عنده بوّابين، فقالت: «لَمْ أَعْرِفْكَ». |
+| 12 | فقال: «إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى». |
+| 13 | ها هي الثواني الخمس. ليس بعد أسبوع، فالكل يتأقلم في النهاية. بل اللحظة الأولى: الاتصال، الباب يُغلق، التشخيص. ما يخرج منك قبل أن تراجع نفسك… هذا هو صبرك. |
+| 14 | والصبر لا يعني ألّا تبكي، بل أن يؤلمك الابتلاء دون أن تُخرج الله من المركز. |
+| 15 | ومن يفعل ذلك؟ أعوذ بالله من الشيطان الرجيم: «إِنَّ اللَّهَ مَعَ الصَّابِرِينَ». الله لا يراقبك من بعيد، بل هو معك. «إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ»: أجر بلا حدود. |
+| 16 | فإن رسبت في هذا الاختبار من قبل، فلم ترسب للأبد. ستأتي صدمة أولى أخرى، والآن تعرف أين تقف. |
+| 17 | لأن الصبر ليس أن تنتظر مرور العاصفة، بل أن ترفض أن تُحرّك العاصفةُ قِبلتك. |
+
+## 5 more hooks to test (strongest first)
+1. "You've probably already failed the hardest test of sabr… and you didn't even notice." *(used above)*
+2. "A grieving woman told the Prophet ﷺ to go away. What he said back changed how I understand every hardship."
+3. "You can be crying on the floor and have perfect sabr. And you can be completely calm and have none."
+4. "Sabr isn't measured in months. It's measured in about five seconds, and most of us fail them."
+5. "Everyone becomes patient eventually. That's exactly why it doesn't count."
+
+**Tip:** film hooks 1–3 as three separate takes of the first 15 seconds and A/B test them with Instagram's trial reels. Keep everything after 0:15 identical.
+
+## Caption (v2)
+> You've probably already failed the hardest test of sabr, without noticing. 🤍
+> The Prophet ﷺ defined patience in one sentence: "Patience is only at the first strike." (Bukhari & Muslim)
+> Sabr isn't waiting for the storm to pass. It's refusing to let the storm move your Qiblah.
+>
+> #Sabr #PatienceInIslam #IslamicReminder #Qadr #FirstStrike
+
+---
+---
+
+# VERSION 1 (earlier draft, kept for reference)
+
+
 **Format, the same as the original:** one person, one continuous handheld selfie close-up, vertical, plain white wall. No cuts, no b-roll, no music. Calm, warm, deliberate delivery to camera, using the hands. Arabic subtitles burned in at the bottom. No call to action.
 **Engine (Seo Brothers):** open and close loops. Every line answers one question and leaves a new one. Loops overlap, so there's no clean point to swipe away.
 **Length:** 291 spoken words (counted with `wc -w`; 15 of them are the Arabic recitation in L16, so 276 are English). Read aloud at Ousama's pace with the written pauses, it runs about 1:45–1:55. That's roughly a third shorter than the original 2:44. The "tight cut" note at the end brings it to about 1:30.
