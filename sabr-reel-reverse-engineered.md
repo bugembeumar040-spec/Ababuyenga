@@ -145,3 +145,87 @@ It's keeping your face toward Allah *while it's still raining*."
 | Bonus line: "How wonderful is the affair of the believer… if harm befalls him he is patient, and that is good for him" | Sahih Muslim 2999 |
 
 Please check the hadith wording against sunnah.com before posting. The translations above are paraphrased for spoken delivery.
+
+---
+---
+
+# PART 6: The "Seo Brothers" format, reverse-engineered
+
+**Source:** @seo.bros, "how to keep retention" (instagram.com/reel/DgwBNw0RkcV), Dec 9, 2026. ~31K likes, 237 comments, **54 seconds**.
+
+## How their format works
+
+| Element | What they do |
+|---|---|
+| **Cast** | 2 people at podcast mics. **The Asker** plays the confused viewer ("I'm kind of stupid, give me an example"). **The Expert** gives short answers. |
+| **Hook (0–1.5s)** | A one-line question that names the viewer's pain point: "How do you make a video go viral?" |
+| **Answer that opens a new question** | The Expert answers in 3–4 words ("Open and close loops."), which forces "What does that mean?" |
+| **Core mechanic: open/close loops** | Every line answers the last question **and** raises a new one, so the viewer keeps asking "wait, what?" and doesn't scroll. |
+| **Live demo** | The Expert stops explaining and *does* it on the Asker with a story told one loop at a time: brother missing for 2 days → car at the airport → one-way ticket to Vegas → married a girl that week. |
+| **Asker as stand-in** | The Asker voices the viewer's curiosity out loud ("Why Vegas?") and then realises "Oh, it's working on me." |
+| **Meta payoff** | "If you stayed to the end, it worked on you too." This tells the viewer that their own retention proved the point. |
+| **CTA** | "Follow us for more ___." A follow-button graphic animates in. |
+| **Visuals** | Split screen: the speaker in a rounded box on top, minimal black-and-red line animation underneath (one icon per loop on a timeline). Word-by-word captions with key words highlighted. A cut every 1.5–2.5s. Lo-fi beat underneath, plus pops and whooshes on each graphic. |
+
+### The template
+```
+ASKER:   [Pain-point question]                       ← hook, <2s
+EXPERT:  [3–4 word answer that's a riddle]           ← opens loop
+ASKER:   "What does that mean?"
+EXPERT:  [Simple explanation, 1–2 lines]
+ASKER:   "I'm still lost — give me an example."
+EXPERT:  [Story, ONE loop per line; Asker reacts with a question each time]
+ASKER:   "Oh… it's working on me."  /  realisation beat
+EXPERT:  [Payoff: why it matters + meta line that turns it on the viewer]
+EXPERT:  "Follow for more ___."
+```
+
+---
+
+## The Sabr script, rewritten in the Seo Brothers format (~55s)
+
+**Cast:** ASKER (curious, a bit blunt) and SCHOLAR/EXPERT (calm, short sentences).
+**Bottom-half animation:** a timeline line, with a new icon added for each loop.
+
+| Time | Speaker | Line | On-screen text / animation |
+|---|---|---|---|
+| 0:00 | **ASKER** | "How do you have sabr when life just *crushes* you?" | `have SABR` / `CRUSHES you?` |
+| 0:02 | **EXPERT** | "You've only got five seconds." | `FIVE SECONDS` ⏱ (open red loop) |
+| 0:04 | **ASKER** | "Five seconds? What does that mean?" | `what does that mean?` |
+| 0:06 | **EXPERT** | "Everyone calms down *eventually*. Sabr is what comes out of you in the first moment. Before you can edit yourself." | stick figure + 💥 → `FIRST MOMENT` |
+| 0:12 | **ASKER** | "I'm still lost. Give me an example." | ❓ over Asker |
+| 0:14 | **EXPERT** | "A woman was screaming at a grave." | ⚰️ + crying figure, `THE GRAVE` |
+| 0:16 | **ASKER** | "Whose grave?" | |
+| 0:17 | **EXPERT** | "Her child's. Then a stranger walks up and tells her: *'Fear Allah and be patient.'*" | 🚶 figure appears |
+| 0:21 | **ASKER** | "Bro, at a funeral? What did she say?" | `what did she say?` |
+| 0:23 | **EXPERT** | "She snapped at him: *'Leave me alone. You haven't been hit like I have.'*" | 💢 `LEAVE ME ALONE` |
+| 0:26 | **ASKER** | "Fair… so who was the man?" | |
+| 0:28 | **EXPERT** | "Someone told her afterwards: *'That was the Prophet ﷺ.'*" | ✨ `THE PROPHET ﷺ` |
+| 0:30 | **ASKER** | "No way. What did she do?!" | Asker hands up |
+| 0:32 | **EXPERT** | "She ran to his house to apologise. And there were no guards at his door." | 🚪 `NO GUARDS` |
+| 0:35 | **ASKER** | "Wait, so was he angry?" | |
+| 0:37 | **EXPERT** | "No. He said one sentence: ***'Patience is at the first strike.'***" | 💥 `THE FIRST STRIKE` (loop closes) |
+| 0:41 | **ASKER** | "…Oh. So sabr isn't *not* crying." | realisation beat, music dips |
+| 0:43 | **EXPERT** | "No. Even the Prophet ﷺ cried when his son died. Sabr is hurting **without** letting go of Allah. And Allah says, *'Indeed, Allah is with the patient.'*" | 💧 → `ALLAH IS WITH THE PATIENT` (2:153) |
+| 0:50 | **EXPERT** (to camera) | "And if you're still here, your heart needed this. Send it to someone in their first strike. Follow for more." | follow card `Follow → Following` |
+
+### Why this version keeps people watching
+- **The hook** names the viewer's pain in the first second, as the Seo Brothers hook does.
+- **"Five seconds"** is a riddle answer that forces "what does that mean?", the same move as their "Open and close loops."
+- **The story runs as 6 chained loops** (grave → whose → stranger → what she said → who he was → what he did). Each line closes one question and opens the next. This is their "brother missing" device, using a true hadith.
+- **The Asker voices the questions the viewer is already thinking**, and has a realisation beat ("Oh, so sabr isn't *not* crying").
+- **The meta line is adapted for dawah.** Instead of "it worked on you", it's "your heart needed this", which leads into a **share** CTA. Shares give more reach than follows.
+
+### Production checklist
+- [ ] 2 mics, 2 people, foam or plain background, a cut every ~2s between speakers
+- [ ] Top half: speaker in a rounded box. Bottom half: black line art, with **red** for the open loop and **black** for the closed loop
+- [ ] Word-by-word captions, with key words highlighted (SABR, FIRST STRIKE, WITH THE PATIENT)
+- [ ] A soft pop SFX on each new icon. Drop the beat out on "The first strike" and on the Qur'an line
+- [ ] Bracket the Qur'an verse with silence. Keep music off during recitation if your audience prefers that
+
+### Sources for this script
+- The woman at the grave, "Patience is at the first strike", no doorkeepers: Sahih al-Bukhari 1283, Sahih Muslim 926
+- The Prophet ﷺ weeping at Ibrahim's death: Sahih al-Bukhari 1303
+- "Indeed, Allah is with the patient": Qur'an 2:153
+
+*(The narration names only "a woman" and doesn't say outright that the grave was her child's. Many commentaries say it was, but if you want to be strictly literal, change line 0:17 to "Someone she loved.")*
