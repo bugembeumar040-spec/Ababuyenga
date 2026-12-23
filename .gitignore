@@ -4,3 +4,4 @@ client_secret*.json
 youtube/thumbs/*.png
 __pycache__/
 *.pyc
+animation/out/
