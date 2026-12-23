@@ -1,7 +1,7 @@
 // [start, end, text ("|" = line break), Quran reference if Arabic]
 const CAPS=[
 [0,1.5,'Three different Prophets,'],[1.5,3.15,'three different duas,'],[3.18,4.95,'and Allah gave all three'],[4.95,6.7,'the same answer.'],
-[6.82,8.82,'Ayyub, after a long trial,'],[8.85,10.3,'described his state.'],[10.34,10.68,'He said,'],
+[6.82,8.82,'Ayyub, after a long trial,'],[8.85,10.3,'described his state.'],[10.34,10.66,'He said,'],
 [10.68,13.3,'أَنِّى مَسَّنِىَ ٱلضُّرُّ','Quran 21:83'],[13.32,15.04,'“Harm has touched me.”'],[15.06,16.86,'فَٱسْتَجَبْنَا لَهُۥ','Quran 21:84'],[16.88,18.3,'So We answered him.'],
 [18.36,20.05,'Yunus, in the darkness,'],[20.08,21.42,'he admitted his mistake.'],[21.44,24.48,'إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ','Quran 21:87'],[24.52,27,'“I was among the wrongdoers.”'],
 [27.12,28.38,'فَٱسْتَجَبْنَا لَهُۥ','Quran 21:88'],[28.4,29.52,'So We answered him.'],
